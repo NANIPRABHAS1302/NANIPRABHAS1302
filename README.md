@@ -23,6 +23,10 @@
 <img src="https://img.shields.io/github/followers/NANIPRABHAS1302?label=Followers&style=for-the-badge&logo=github&color=0d1117&labelColor=DC2626" alt="Followers" />
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FNANIPRABHAS1302&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=0d1117&labelColor=DC2626" alt="Public repositories" />
 
+<br/><br/>
+
+<img src="https://wttr.in/Bengaluru_0pq.png" alt="Bengaluru Live Weather" height="60" />
+
 </div>
 
 ---
