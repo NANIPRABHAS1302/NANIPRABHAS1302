@@ -34,7 +34,7 @@ jobs:
           # Wide multi-column layout matching the lowlighter/metrics dashboard design
           config_display: large
           config_timezone: Asia/Kolkata
-          config_order: base, metadata, pagespeed, isocalendar, habits, topics, languages, lines
+          config_order: base, metadata, isocalendar, topics, languages, lines
           config_padding: 8, 10%
 
           # Core GitHub profile overview blocks
@@ -47,13 +47,9 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
-          # Coding Habits: commits per hour, per weekday, and recent language activity
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_habits_days: 14
-          plugin_habits_facts: yes
-          plugin_habits_charts: yes
-          plugin_habits_charts_type: classic
+          # Disabled to prevent rate-limit / API errors in generated SVG
+          plugin_habits: no
+          plugin_pagespeed: no
 
           # Mastered Technologies & Topics icon grid
           plugin_topics: yes
@@ -71,9 +67,3 @@ jobs:
           # Lines added / removed across repositories
           plugin_lines: yes
           plugin_lines_history_limit: 1
-
-          # PageSpeed Insights for live portfolio website
-          plugin_pagespeed: yes
-          plugin_pagespeed_url: https://naniprabhas1302.github.io
-          plugin_pagespeed_detailed: yes
-          plugin_pagespeed_screenshot: no
