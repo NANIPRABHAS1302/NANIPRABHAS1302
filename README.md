@@ -25,7 +25,7 @@
 
 <br/><br/>
 
-<img src="https://wttr.in/Bengaluru_0pq.png" alt="Bengaluru Live Weather" height="60" />
+<p align="center"><img src="assets/weather.svg" alt="Bengaluru Live Weather" width="520" /></p>
 
 </div>
 
