@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="176" viewBox="0 0 520 176" role="img" aria-label="Bengaluru, IN Live Weather: 23°C Clear Night">
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="176" viewBox="0 0 520 176" role="img" aria-label="Bengaluru, IN Live Weather: 19°C Overcast">
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0d1117"/>
@@ -18,56 +18,14 @@
 
   <g clip-path="url(#cardClip)">
     <rect x="1" y="1" width="518" height="174" rx="16" fill="url(#bgGrad)"/>
-    <circle cx="24" cy="18" r="0.9" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.2s" begin="-0.0s" repeatCount="indefinite"/>
-      </circle><circle cx="67" cy="47" r="1.4" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.0s" begin="-0.3s" repeatCount="indefinite"/>
-      </circle><circle cx="110" cy="76" r="1.8" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.8s" begin="-0.6s" repeatCount="indefinite"/>
-      </circle><circle cx="153" cy="105" r="0.9" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="4.6s" begin="-0.9s" repeatCount="indefinite"/>
-      </circle><circle cx="196" cy="134" r="1.4" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.2s" begin="-1.2s" repeatCount="indefinite"/>
-      </circle><circle cx="239" cy="45" r="1.8" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/>
-      </circle><circle cx="282" cy="74" r="0.9" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.8s" begin="-1.8s" repeatCount="indefinite"/>
-      </circle><circle cx="325" cy="103" r="1.4" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="4.6s" begin="-2.1s" repeatCount="indefinite"/>
-      </circle><circle cx="368" cy="132" r="1.8" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.2s" begin="-2.4s" repeatCount="indefinite"/>
-      </circle><circle cx="411" cy="43" r="0.9" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.0s" begin="-2.7s" repeatCount="indefinite"/>
-      </circle><circle cx="454" cy="72" r="1.4" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.8s" begin="-3.0s" repeatCount="indefinite"/>
-      </circle><circle cx="25" cy="101" r="1.8" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="4.6s" begin="-3.3s" repeatCount="indefinite"/>
-      </circle><circle cx="68" cy="130" r="0.9" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.2s" begin="-3.6s" repeatCount="indefinite"/>
-      </circle><circle cx="111" cy="41" r="1.4" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.0s" begin="-3.9s" repeatCount="indefinite"/>
-      </circle><circle cx="154" cy="70" r="1.8" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.8s" begin="-4.2s" repeatCount="indefinite"/>
-      </circle><circle cx="197" cy="99" r="0.9" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="4.6s" begin="-4.5s" repeatCount="indefinite"/>
-      </circle><circle cx="240" cy="128" r="1.4" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.2s" begin="-4.8s" repeatCount="indefinite"/>
-      </circle><circle cx="283" cy="39" r="1.8" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.0s" begin="-5.1s" repeatCount="indefinite"/>
-      </circle><circle cx="326" cy="68" r="0.9" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.8s" begin="-5.4s" repeatCount="indefinite"/>
-      </circle><circle cx="369" cy="97" r="1.4" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="4.6s" begin="-5.7s" repeatCount="indefinite"/>
-      </circle><circle cx="412" cy="126" r="1.8" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.2s" begin="-6.0s" repeatCount="indefinite"/>
-      </circle><circle cx="455" cy="37" r="0.9" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.0s" begin="-6.3s" repeatCount="indefinite"/>
-      </circle><circle cx="26" cy="66" r="1.4" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.8s" begin="-6.6s" repeatCount="indefinite"/>
-      </circle><circle cx="69" cy="95" r="1.8" fill="#F8FAFC">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="4.6s" begin="-6.9s" repeatCount="indefinite"/>
-      </circle><g transform="translate(442, 46)">
-      <path d="M12 20A15 15 0 0 1-3 5c0-2.8.8-5.4 2.1-7.6A16 16 0 1 0 19.6 17.9c-2.2 1.3-4.8 2.1-7.6 2.1Z" fill="#E2E8F0" opacity="0.92"/>
+    
+    <g opacity="0.22" fill="#CBD5E1">
+      <ellipse cx="140" cy="46" rx="74" ry="18">
+        <animateTransform attributeName="transform" type="translate" values="-28 0;28 0;-28 0" dur="16s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="380" cy="64" rx="86" ry="20">
+        <animateTransform attributeName="transform" type="translate" values="26 0;-26 0;26 0" dur="20s" repeatCount="indefinite"/>
+      </ellipse>
     </g>
     <rect x="1" y="1" width="518" height="3.5" fill="url(#accentTop)"/>
 
@@ -76,19 +34,19 @@
       <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
     </circle>
     <text x="41" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Bengaluru, IN</text>
-    <text x="496" y="34" text-anchor="end" font-family="'Fira Code', ui-monospace, monospace" font-size="11" fill="#94A3B8">Updated 28 Nov, 08:32 pm IST</text>
+    <text x="496" y="34" text-anchor="end" font-family="'Fira Code', ui-monospace, monospace" font-size="11" fill="#94A3B8">Updated 29 Nov, 03:51 am IST</text>
 
     <!-- Main Temperature + Condition -->
-    <text x="24" y="106" font-family="Inter, -apple-system, sans-serif" font-size="54" font-weight="800" fill="#FFFFFF" letter-spacing="-2">23°C</text>
-    <text x="166" y="82" font-family="Inter, -apple-system, sans-serif" font-size="17" font-weight="700" fill="#FCA5A5">Clear Night</text>
-    <text x="166" y="103" font-family="'Fira Code', ui-monospace, monospace" font-size="12" fill="#CBD5E1">↑28° / ↓20° · Feels like 24°C</text>
+    <text x="24" y="106" font-family="Inter, -apple-system, sans-serif" font-size="54" font-weight="800" fill="#FFFFFF" letter-spacing="-2">19°C</text>
+    <text x="166" y="82" font-family="Inter, -apple-system, sans-serif" font-size="17" font-weight="700" fill="#FCA5A5">Overcast</text>
+    <text x="166" y="103" font-family="'Fira Code', ui-monospace, monospace" font-size="12" fill="#CBD5E1">↑27° / ↓18° · Feels like 20°C</text>
 
     <!-- Bottom Telemetry Chips -->
     <rect x="24" y="128" width="142" height="28" rx="8" fill="#0d1117" fill-opacity="0.72" stroke="#30363d"/>
-    <text x="36" y="146" font-family="'Fira Code', ui-monospace, monospace" font-size="11" fill="#CBD5E1">Humidity: <tspan fill="#FFFFFF" font-weight="700">75%</tspan></text>
+    <text x="36" y="146" font-family="'Fira Code', ui-monospace, monospace" font-size="11" fill="#CBD5E1">Humidity: <tspan fill="#FFFFFF" font-weight="700">95%</tspan></text>
 
     <rect x="176" y="128" width="150" height="28" rx="8" fill="#0d1117" fill-opacity="0.72" stroke="#30363d"/>
-    <text x="188" y="146" font-family="'Fira Code', ui-monospace, monospace" font-size="11" fill="#CBD5E1">Wind: <tspan fill="#FFFFFF" font-weight="700">12 km/h</tspan></text>
+    <text x="188" y="146" font-family="'Fira Code', ui-monospace, monospace" font-size="11" fill="#CBD5E1">Wind: <tspan fill="#FFFFFF" font-weight="700">11 km/h</tspan></text>
 
     <rect x="336" y="128" width="160" height="28" rx="8" fill="#0d1117" fill-opacity="0.72" stroke="#30363d"/>
     <text x="348" y="146" font-family="'Fira Code', ui-monospace, monospace" font-size="11" fill="#94A3B8">Open-Meteo · <tspan fill="#F87171" font-weight="700">IST</tspan></text>
