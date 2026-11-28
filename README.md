@@ -82,28 +82,30 @@ Pre-final year B.Tech CSE (AI & ML) candidate focused on **LLM agent reliability
 
 ---
 
+<!-- AUTO:START -->
 ### Research & Publications
 
-- **AIR 2026 — 2nd International Conference on AI and Robotics (Springer LNNS Series)** *(Accepted 15 Apr 2026 · Nazarbayev University, Astana)*  
-  **"Multi-Agent Reinforcement Learning-Based Resilient Self-Healing Control for Dynamic Traffic Signal Networks"**  
-  Decentralized PPO-based Multi-Agent Reinforcement Learning with queue-based drift detection evaluated on a 5-intersection SUMO network (3 independent runs): PPO reduced average queue length by **4.25%** (34.56 vs 36.09 vehicles) and waiting time by **1.10%**; self-healing PPO achieved **3.46%** queue reduction while quantifying the efficiency–resilience trade-off.
+- **2nd International Conference on AI and Robotics (AIR 2026) · Nazarbayev University, Astana · Springer LNNS** *(Accepted · Accepted 15 April 2026 (Conference 8–9 May 2026))*  
+  **"Multi-Agent Reinforcement Learning-Based Resilient Self-Healing Control for Dynamic Traffic Signal Networks"** — [Research Page](https://naniprabhas1302.github.io/research/air-2026-marl-traffic-control/)  
+  Decentralized PPO-based Multi-Agent Reinforcement Learning framework with queue-based drift detection and self-healing recovery evaluated on a 5-intersection SUMO network across 3 independent runs.
 
-- **SACSCJ 2026 — South Asian Conference on Sustainability & Climate Justice** *(Presented · Jul 2026 – Sep 2026)*  
-  **"Efficient Lightweight Deep Learning Models for Automated Waste Classification Supporting Circular Economy and Sustainable Cities"**  
-  Benchmarked Baseline CNN, MobileNetV2, and EfficientNet-B0 on 2,527 TrashNet images with stratified 70:15:15 splits, class-weighted training, and Grad-CAM explainability; achieved **79.90% test accuracy** and **79.73% weighted F1-score** with EfficientNet-B0.
+- **South Asian Conference on Sustainability & Climate Justice (SACSCJ 2026)** *(Presented · 2026)*  
+  **"Explainable CNN-Based Automated Waste Classification Benchmarking on TrashNet"** — [Research Page](https://naniprabhas1302.github.io/research/sacscj-2026-waste-classification/)  
+  Comparative evaluation of Baseline CNN, MobileNetV2, and EfficientNet-B0 on 2,527 TrashNet images with stratified 70:15:15 splits, class-weighted training, and Grad-CAM visual explainability.
 
 ---
 
 ### Featured Projects
 
-| Project | Stack | Highlights & Verified Impact | Link |
+| Project | Stack | Verified Summary | Links |
 | :--- | :--- | :--- | :--- |
-| **TraceRecover** | Python, ReAct Agents, FastAPI, NLI Verification, JSONL Tracing, QLoRA | Evidence-grounded, self-healing LLM agent reliability framework (`Plan → Execute → Recover → Verify → Decide`). Across **100 tasks / 300 paired runs**: **100% vs 86%** (0% faults), **89% vs 58%** (20% faults), **79% vs 40%** (40% faults), **0% hallucination** (`p = 1.03 × 10⁻²⁵`). | [Repository](https://github.com/NANIPRABHAS1302/TraceRecover) |
-| **SupeRR Selector Season 2** | Python, Pandas, NumPy, SciPy, Scikit-learn, Streamlit, Plotly | Bayesian pressure-impact cricket analytics engine analyzing **193,988 validated IPL & T20I deliveries across 819 matches** (from 237,170 raw records / 883 matches) with empirical Bayes shrinkage and continuous Pressure Index. | [Repository](https://github.com/NANIPRABHAS1302/superr-selector-s2) |
-| **Medical Equipment Failure Predictor** | Python, Flask, Scikit-learn, SHAP, Isolation Forest, JavaScript | Explainable AI decision-support prototype combining ML failure-risk scoring, Isolation Forest anomaly detection, SHAP risk drivers, and auditable approval workflows *(engineering prototype, not clinically validated)*. | [Repository](https://github.com/NANIPRABHAS1302/medical-equipment-failure) |
-| **UrbanShield AI** | Python, FastAPI, React, SQLAlchemy, SQLite, NetworkX, Leaflet.js, JWT | Urban safety & risk-aware routing platform with an explainable MCDA risk engine, Dijkstra Safest/Fastest/Balanced routes, geofencing, route-deviation alerts, and **15/15 passing automated tests**. | [Portfolio](https://naniprabhas1302.github.io/#projects) |
-| **GlucoTwin AI** | Python, LightGBM, PyTorch, Pandas, Streamlit | Predictive glucose digital twin forecasting **60-minute and 120-minute** blood glucose horizons from Continuous Glucose Monitoring (CGM) time-series data. | [Portfolio](https://naniprabhas1302.github.io/#projects) |
-| **Explainable Waste Classification CNN** | Python, TensorFlow/Keras, EfficientNet-B0, MobileNetV2, OpenCV, Grad-CAM | Evaluated Baseline CNN vs MobileNetV2 vs EfficientNet-B0 on **2,527 TrashNet images**, achieving **79.90% test accuracy** and **79.73% weighted F1-score**. | [Portfolio](https://naniprabhas1302.github.io/#projects) |
+| **TraceRecover** | Python, ReAct Agents, FastAPI, JSONL Tracing, NLI Verification | Evidence-grounded, self-healing & uncertainty-aware reliability framework for tool-augmented LLM agents. (**100 tasks / 300 runs** · **100% / 89% / 79% (0% hallucination)** · **p = 1.03e-25**) | [Repo](https://github.com/NANIPRABHAS1302/TraceRecover) · [Case Study](https://naniprabhas1302.github.io/projects/tracerecover/) |
+| **SupeRR Selector Season 2** | Python, Pandas, NumPy, SciPy, Scikit-learn | Bayesian pressure-impact cricket analytics engine evaluating 193,988 validated IPL & Men's T20I deliveries. (**193,988 deliveries / 819 matches** · **Rank #46**) | [Repo](https://github.com/NANIPRABHAS1302/superr-selector-s2) · [Case Study](https://naniprabhas1302.github.io/projects/superr-selector-s2/) |
+| **Medical Equipment Failure Predictor** | Python, Flask, Scikit-learn, SHAP, Isolation Forest | Explainable AI maintenance decision-support prototype combining Scikit-learn, Isolation Forest, SHAP, and Flask. (**Working XAI prototype**) *(Research prototype only — not a certified medical device)* | [Repo](https://github.com/NANIPRABHAS1302/medical-equipment-failure) · [Case Study](https://naniprabhas1302.github.io/projects/medical-equipment-predictor/) |
+| **UrbanShield AI** | Python, FastAPI, React, SQLAlchemy, SQLite | Bengaluru predictive urban safety & risk-aware safe-routing platform with explainable MCDA scoring. (**15/15 automated tests**) | [Repo](https://github.com/NANIPRABHAS1302/UrbanShield-AI) · [Case Study](https://naniprabhas1302.github.io/projects/urbanshield-ai/) |
+| **GlucoTwin AI** | Python, LightGBM, PyTorch, Pandas, NumPy | Predictive glucose digital twin prototype forecasting 60-minute and 120-minute CGM trajectories. (**112,462 CGM readings**) *(Research prototype only — not a certified medical device)* | [Repo](https://github.com/NANIPRABHAS1302/GlucoTwin-AI) · [Case Study](https://naniprabhas1302.github.io/projects/glucotwin-ai/) |
+| **Explainable Waste Classification CNN** | Python, TensorFlow/Keras, EfficientNet-B0, MobileNetV2, OpenCV | Controlled benchmark of Baseline CNN, MobileNetV2, and EfficientNet-B0 with Grad-CAM on 2,527 TrashNet images (SACSCJ 2026). (**79.90% Acc · 79.73% F1**) | [Repo](https://github.com/NANIPRABHAS1302/waste-classification-research) · [Case Study](https://naniprabhas1302.github.io/projects/waste-classification-cnn/) |
+<!-- AUTO:END -->
 
 <details>
 <summary><strong>Additional Projects, Hackathons, Codeathons &amp; Certifications</strong></summary>

@@ -12,13 +12,15 @@ jobs:
   update-profile-assets:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout profile repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - uses: actions/setup-node@v4
+      - name: Setup Node.js 22
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: "22"
 
-      - name: Generate live Bengaluru weather SVG
+      - name: Generate live Bengaluru weather SVG (with offline fallback)
         run: node scripts/generate_weather_svg.mjs
 
       - name: Generate cinematic profile badges & live GitHub stats SVG
