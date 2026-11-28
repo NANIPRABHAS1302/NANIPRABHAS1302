@@ -14,6 +14,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-naniprabhas1302.github.io-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white)](https://naniprabhas1302.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lakshmi-narasimha-reddy-104972282/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--6721--2855-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-6721-2855)
 [![Email](https://img.shields.io/badge/Email-naniprabhas1302%40gmail.com-1F2937?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:naniprabhas1302@gmail.com)
 
 <br/>
@@ -78,11 +79,11 @@ Pre-final year B.Tech CSE (AI & ML) candidate focused on **LLM agent reliability
 
 ### Research & Publications
 
-- **AIR 2026 — 2nd International Conference on AI and Robotics (Springer LNNS Series)** *(Accepted · Jan 2026 – Jun 2026)*  
+- **AIR 2026 — 2nd International Conference on AI and Robotics (Springer LNNS Series)** *(Accepted 15 Apr 2026 · Nazarbayev University, Astana)*  
   **"Multi-Agent Reinforcement Learning-Based Resilient Self-Healing Control for Dynamic Traffic Signal Networks"**  
-  Contributed to a decentralized PPO-based Multi-Agent Reinforcement Learning approach for adaptive urban traffic signal control, evaluated under dynamic conditions using SUMO-based traffic simulations.
+  Decentralized PPO-based Multi-Agent Reinforcement Learning with queue-based drift detection evaluated on a 5-intersection SUMO network (3 independent runs): PPO reduced average queue length by **4.25%** (34.56 vs 36.09 vehicles) and waiting time by **1.10%**; self-healing PPO achieved **3.46%** queue reduction while quantifying the efficiency–resilience trade-off.
 
-- **SACSCJ 2026 — South Asian Conference on Sustainability & Climate Justice** *(Jul 2026 – Sep 2026)*  
+- **SACSCJ 2026 — South Asian Conference on Sustainability & Climate Justice** *(Presented · Jul 2026 – Sep 2026)*  
   **"Efficient Lightweight Deep Learning Models for Automated Waste Classification Supporting Circular Economy and Sustainable Cities"**  
   Benchmarked Baseline CNN, MobileNetV2, and EfficientNet-B0 on 2,527 TrashNet images with stratified 70:15:15 splits, class-weighted training, and Grad-CAM explainability; achieved **79.90% test accuracy** and **79.73% weighted F1-score** with EfficientNet-B0.
 
@@ -92,39 +93,47 @@ Pre-final year B.Tech CSE (AI & ML) candidate focused on **LLM agent reliability
 
 | Project | Stack | Highlights & Verified Impact | Link |
 | :--- | :--- | :--- | :--- |
-| **TraceRecover** | Python, ReAct Agents, JSONL Tracing, CLI | Self-healing, evidence-grounded reliability framework (`Plan → Execute → Recover → Verify → Decide`) with configurable failure injection and trace metadata. | [Repository](https://github.com/NANIPRABHAS1302/TraceRecover) |
-| **SupeRR Selector Season 2** | Python, Pandas, NumPy, Bayesian Modeling | Bayesian pressure-impact cricket analytics engine evaluating **193,988 IPL & T20I deliveries** with a continuous ball-by-ball Pressure Index. | [Repository](https://github.com/NANIPRABHAS1302/superr-selector-s2) |
-| **Medical Equipment Failure Predictor** | Python, Flask, Scikit-learn, XAI, JavaScript | Explainable AI decision-support prototype predicting medical equipment failures with Flask inference APIs and a live JavaScript monitoring dashboard. | [Repository](https://github.com/NANIPRABHAS1302/medical-equipment-failure) |
-| **UrbanShield AI** | Python, FastAPI, React, SQLAlchemy, SQLite, NetworkX, Leaflet.js | Urban safety & risk-aware routing platform with an explainable MCDA risk engine, Dijkstra Safest/Fastest/Balanced routes, JWT auth, geofencing, and **15/15 passing automated tests**. | [Portfolio](https://naniprabhas1302.github.io/#projects) |
+| **TraceRecover** | Python, ReAct Agents, FastAPI, NLI Verification, JSONL Tracing, QLoRA | Evidence-grounded, self-healing LLM agent reliability framework (`Plan → Execute → Recover → Verify → Decide`). Across **100 tasks / 300 paired runs**: **100% vs 86%** (0% faults), **89% vs 58%** (20% faults), **79% vs 40%** (40% faults), **0% hallucination** (`p = 1.03 × 10⁻²⁵`). | [Repository](https://github.com/NANIPRABHAS1302/TraceRecover) |
+| **SupeRR Selector Season 2** | Python, Pandas, NumPy, SciPy, Scikit-learn, Streamlit, Plotly | Bayesian pressure-impact cricket analytics engine analyzing **193,988 validated IPL & T20I deliveries across 819 matches** (from 237,170 raw records / 883 matches) with empirical Bayes shrinkage and continuous Pressure Index. | [Repository](https://github.com/NANIPRABHAS1302/superr-selector-s2) |
+| **Medical Equipment Failure Predictor** | Python, Flask, Scikit-learn, SHAP, Isolation Forest, JavaScript | Explainable AI decision-support prototype combining ML failure-risk scoring, Isolation Forest anomaly detection, SHAP risk drivers, and auditable approval workflows *(engineering prototype, not clinically validated)*. | [Repository](https://github.com/NANIPRABHAS1302/medical-equipment-failure) |
+| **UrbanShield AI** | Python, FastAPI, React, SQLAlchemy, SQLite, NetworkX, Leaflet.js, JWT | Urban safety & risk-aware routing platform with an explainable MCDA risk engine, Dijkstra Safest/Fastest/Balanced routes, geofencing, route-deviation alerts, and **15/15 passing automated tests**. | [Portfolio](https://naniprabhas1302.github.io/#projects) |
 | **GlucoTwin AI** | Python, LightGBM, PyTorch, Pandas, Streamlit | Predictive glucose digital twin forecasting **60-minute and 120-minute** blood glucose horizons from Continuous Glucose Monitoring (CGM) time-series data. | [Portfolio](https://naniprabhas1302.github.io/#projects) |
-| **Explainable Waste Classification CNN** | Python, TensorFlow/Keras, EfficientNet-B0, MobileNetV2, Grad-CAM | Evaluated Baseline CNN vs MobileNetV2 vs EfficientNet-B0 on **2,527 TrashNet images**, achieving **79.90% test accuracy** and **79.73% weighted F1-score**. | [Portfolio](https://naniprabhas1302.github.io/#projects) |
+| **Explainable Waste Classification CNN** | Python, TensorFlow/Keras, EfficientNet-B0, MobileNetV2, OpenCV, Grad-CAM | Evaluated Baseline CNN vs MobileNetV2 vs EfficientNet-B0 on **2,527 TrashNet images**, achieving **79.90% test accuracy** and **79.73% weighted F1-score**. | [Portfolio](https://naniprabhas1302.github.io/#projects) |
 
 <details>
-<summary><strong>Additional Projects, Hackathons &amp; Certifications</strong></summary>
+<summary><strong>Additional Projects, Hackathons, Codeathons &amp; Certifications</strong></summary>
 
-#### Additional Projects
+#### Additional Full-Stack, Vision &amp; IoT Projects
 - **IPL Crunch '26 Data Analytics & ML Challenge** *(Python, Pandas, NumPy, Random Forest)* — Analyzed **289,673+ ball-by-ball records** across 18 IPL seasons; secured **Rank #46**.
+- **Deep Learning Image Classifier** *(Python, TensorFlow, Keras, MobileNetV2)* — Transfer-learning classifier with augmentation and fine-tuning achieving **~94% classification accuracy**.
+- **Face Recognition Attendance System** *(Python, OpenCV, Face Recognition)* — Real-time face detection and timestamped CSV attendance logging.
 - **Smart Voting Assistant** *(Node.js, Express.js, JavaScript, Google Cloud Run, Vercel)* — Multilingual conversational civic assistant with voter eligibility guidance, voice input, and polling-location lookup.
 - **TaskPilot AI** *(React.js, Node.js, Express.js, MongoDB, JWT, Google Gemini API)* — AI-powered MERN project planner decomposing project ideas into structured, prioritized tasks.
 - **Royal Task Manager** *(MongoDB, Express.js, React.js, Node.js, JWT)* — Full-stack task management platform with JWT authentication, filtering, and CRUD workflows.
+- **Smart Street Light System** *(IoT, LDR Sensor, Embedded C, Microcontroller)* — Automated ambient-light street lighting prototype.
 
-#### Hackathons, Awards & Leadership
-- **Runner-Up** — Innovex Storm Hackathon 2026, SRM University *(Apr 2026)*
-- **Rank #46** — IPL Crunch '26 Data Analytics & ML Challenge *(Jun 2026)*
-- **PromptWars Virtual GenAI Hackathon** — Submitted verified Generative AI solution *(Jul 2026)*
+#### Hackathons, Codeathons &amp; Competitions
+- **Runner-Up (Team Hackwhiz)** — Innovex Storm Hackathon 2026, SRMIST Chennai via Unstop *(Apr 2026)*
+- **Rank #46** — IPL Crunch '26 Data & ML Challenge *(Jun 2026)*
+- **PromptWars Virtual GenAI Hackathon** — Verified Generative AI solution submission *(Jul 2026)*
 - **Bharatiya Antariksh Hackathon 2026 (ISRO)** — Participant *(Jul 2026)*
-- **Participant** — Cognizant Technoverse Hackathon 2026, Anvil / Prompt War / Invariant Hackathons (Scaler School of Technology), IBM Dev Day
-- **ASCII Club, CHRIST University** — Photographer & Event Documentation Volunteer *(Jun 2025)*
+- **Cognizant Technoverse Hackathon 2026** — Participant *(Apr–May 2026)*
+- **Scaler School of Technology Hackathons** — Participant across Anvil, Prompt War, and Invariant Hackathons
+- **HackerRank Coding Contests** — Competitive programming & algorithmic problem-solving participant
+- **Leadership & Campus Activities** — Photographer & Event Documentation Volunteer, ASCII Club, CHRIST University *(Jun 2025)*; Inter-college Chess Competitions; R.V. University BGMI E-Sports Event
 
-#### Certifications & Training
+#### Certifications &amp; Training
 - **AWS Academy Graduate – Cloud Foundations** *(AWS Academy)*
 - **Google Cloud Skills Boost** *(Google Cloud)*
-- **Cisco CCNA** — Introduction to Networks; Switching, Routing & Wireless Essentials *(Cisco)*
-- **IBM AI Fundamentals** & **Machine Learning Using Python** *(IBM)*
+- **Cisco Networking Academy** — CCNA: Introduction to Networks; Switching, Routing & Wireless Essentials; Introduction to Cybersecurity; Introduction to Data Science
+- **IBM SkillsBuild** — Artificial Intelligence Fundamentals; **IBM Dev Day**
+- **Simplilearn** — Machine Learning Using Python
+- **Deloitte Australia Data Analytics Job Simulation** *(Forage)*
+- **MongoDB University** — CRUD Operations, Aggregation, Atlas Search & Indexing
+- **Red Hat Academy** — Linux Technical Training
+- **E&ICT Academy MNIT Jaipur** — AOT-2026 *(2026)*
 - **Generative AI & Machine Learning Workshop** *(IISc Bengaluru)*
-- **Deloitte Australia Data Analytics Simulation** *(Forage)*
-- **E&ICT Academy MNIT Jaipur** *(AOT-2026)*
-- **Red Hat Academy** & **MongoDB Database Technology Training**
+- **Infosys Springboard** — Blockchain Technology Foundation
 
 </details>
 
