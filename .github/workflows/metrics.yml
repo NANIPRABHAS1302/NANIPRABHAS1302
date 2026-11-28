@@ -1,9 +1,9 @@
 name: GitHub Metrics
 
 on:
-  # Refresh every 6 hours
+  # Refresh every 3 hours
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "0 */3 * * *"
   # Allow manual runs from the Actions tab
   workflow_dispatch:
   # Re-run when this workflow changes

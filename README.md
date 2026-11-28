@@ -38,7 +38,7 @@ Pre-final year B.Tech CSE (AI & ML) candidate focused on **LLM agent reliability
   <img src="./github-metrics.svg" alt="NANIPRABHAS1302 Live GitHub Metrics Dashboard" width="100%" />
 </div>
 
-<sub>Generated automatically via [lowlighter/metrics](https://github.com/lowlighter/metrics) (3D isometric contributions calendar, coding habits, mastered topics, language breakdown, lines changed, and live PageSpeed Insights for <code>naniprabhas1302.github.io</code>) and refreshed every 6 hours.</sub>
+<sub>Generated automatically via [lowlighter/metrics](https://github.com/lowlighter/metrics) (3D isometric contributions calendar, mastered topics, language breakdown, and lines changed) and refreshed every 3 hours (IST).</sub>
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=NANIPRABHAS1302&show_icons=true&title_color=EF4444&icon_color=EF4444&text_color=C9D1D9&bg_color=0d1117&border_color=30363d&include_all_commits=true&count_private=true" alt="GitHub Stats" />
@@ -47,10 +47,6 @@ Pre-final year B.Tech CSE (AI & ML) candidate focused on **LLM agent reliability
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=NANIPRABHAS1302&background=0d1117&ring=EF4444&fire=EF4444&currStreakLabel=EF4444&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=30363d&border=30363d" alt="Contribution Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NANIPRABHAS1302&bg_color=0d1117&color=EF4444&line=DC2626&point_color=FCA5A5&area=true&area_color=DC2626&title_color=EF4444&hide_border=true&custom_title=Contribution%20Activity%20Graph" alt="Contribution Activity Graph" width="100%" />
 </p>
 
 ---
