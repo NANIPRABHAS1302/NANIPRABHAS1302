@@ -2,32 +2,33 @@
 
 <img src="./assets/banner.jpg" alt="Sukuna Banner — Pyadhindi Lakshmi Narasimha Reddy" width="100%" />
 
-# Pyadhindi Lakshmi Narasimha Reddy (Nani)
-
-<a href="https://naniprabhas1302.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1400&color=EF4444&center=true&vCenter=true&width=720&lines=AI%2FML+Engineer+%7C+Full-Stack+Developer+%7C+Researcher;Multi-Agent+RL+%26+LLM+Agent+Reliability+(TraceRecover);Explainable+Computer+Vision+%7C+AIR+2026+Springer+LNNS" alt="Typing animation" />
-</a>
-
-**B.Tech Computer Science & Engineering (AI & ML) · CHRIST (Deemed to be University), Bengaluru · Expected April 2027**
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-naniprabhas1302.github.io-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white)](https://naniprabhas1302.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lakshmi-narasimha-reddy-104972282/)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--6721--2855-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-6721-2855)
-[![Email](https://img.shields.io/badge/Email-naniprabhas1302%40gmail.com-1F2937?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:naniprabhas1302@gmail.com)
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=NANIPRABHAS1302&label=Profile%20Views&color=DC2626&style=for-the-badge" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/NANIPRABHAS1302?label=Followers&style=for-the-badge&logo=github&color=0d1117&labelColor=DC2626" alt="Followers" />
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FNANIPRABHAS1302&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=0d1117&labelColor=DC2626" alt="Public repositories" />
-
-<br/><br/>
-
-<p align="center"><img src="assets/weather.svg" alt="Bengaluru Live Weather" width="520" /></p>
-
 </div>
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="64%" valign="middle" align="left">
+      <p>
+        <img src="assets/badges/hero-title.svg" width="100%" alt="Pyadhindi Lakshmi Narasimha Reddy (Nani)" />
+      </p>
+      <p>
+        <a href="https://naniprabhas1302.github.io/"><img src="assets/badges/link-portfolio.svg" height="36" alt="Portfolio — naniprabhas1302.github.io" /></a>&nbsp;
+        <a href="https://www.linkedin.com/in/lakshmi-narasimha-reddy-104972282/"><img src="assets/badges/link-linkedin.svg" height="36" alt="LinkedIn — Connect" /></a><br/>
+        <a href="https://orcid.org/0009-0001-6721-2855"><img src="assets/badges/link-orcid.svg" height="36" alt="ORCID — 0009-0001-6721-2855" /></a>&nbsp;
+        <a href="mailto:naniprabhas1302@gmail.com"><img src="assets/badges/link-email.svg" height="36" alt="Email — naniprabhas1302@gmail.com" /></a>
+      </p>
+      <p>
+        <img src="https://komarev.com/ghpvc/?username=NANIPRABHAS1302&label=PROFILE+VIEWS&color=dc2626&labelColor=0d1117&style=for-the-badge" height="36" alt="Profile Views" />&nbsp;
+        <img src="assets/badges/live-stats.svg" height="36" alt="Live GitHub Stats" />
+      </p>
+      <p>
+        <img src="assets/weather.svg" width="100%" alt="Bengaluru Live Weather" />
+      </p>
+    </td>
+    <td width="36%" valign="middle" align="center">
+      <img src="assets/coding-ninja.gif" width="290" alt="Nani Coding Animation" />
+    </td>
+  </tr>
+</table>
 
 ---
 

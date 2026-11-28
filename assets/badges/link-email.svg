@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="294" height="38" viewBox="0 0 294 38" role="img" aria-label="EMAIL · NANIPRABHAS1302@GMAIL.COM">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#161B22"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="1" y="1" width="292" height="36" rx="9"/>
+    </clipPath>
+    <style>
+      .txt {
+        font-family: 'Fira Code', 'Consolas', monospace;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.9px;
+        fill: #F8FAFC;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect x="1" y="1" width="292" height="36" rx="9" fill="url(#bg)"/>
+    <rect x="1" y="1" width="4" height="36" fill="#DC2626"/>
+
+    <!-- Staggered Diagonal Light-Sweep Shimmer -->
+    <polygon points="-80,0 -25,0 -55,38 -110,38" fill="url(#shimmer)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="454 0" dur="4.8s" begin="3.3s" repeatCount="indefinite"/>
+    </polygon>
+
+    <!-- Icon -->
+    <g transform="translate(15, 11)" fill="#DC2626">
+      <rect x="1" y="3" width="14" height="10" rx="1.8" fill="none" stroke="#DC2626" stroke-width="1.5"/><path d="M1.5 4l6.5 4.8L14.5 4" fill="none" stroke="#DC2626" stroke-width="1.4"/>
+    </g>
+
+    <!-- Label -->
+    <text x="39" y="23" class="txt">EMAIL · NANIPRABHAS1302@GMAIL.COM</text>
+  </g>
+
+  <!-- Breathing Border -->
+  <rect x="1" y="1" width="292" height="36" rx="9" fill="none" stroke="#DC2626" stroke-width="1.3" stroke-opacity="0.6">
+    <animate attributeName="stroke-opacity" values="0.35;0.92;0.35" dur="3.6s" begin="3.3s" repeatCount="indefinite"/>
+  </rect>
+</svg>
