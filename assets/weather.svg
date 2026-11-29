@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="176" viewBox="0 0 520 176" role="img" aria-label="Bengaluru, IN Live Weather: 21°C Overcast">
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="176" viewBox="0 0 520 176" role="img" aria-label="Bengaluru, IN Live Weather: 23°C Overcast">
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0d1117"/>
@@ -34,19 +34,19 @@
       <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
     </circle>
     <text x="41" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Bengaluru, IN</text>
-    <text x="496" y="34" text-anchor="end" font-family="'Fira Code', ui-monospace, monospace" font-size="11" fill="#94A3B8">Updated 29 Nov, 08:57 am IST</text>
+    <text x="496" y="34" text-anchor="end" font-family="'Fira Code', ui-monospace, monospace" font-size="11" fill="#94A3B8">Updated 29 Nov, 06:23 pm IST</text>
 
     <!-- Main Temperature + Condition -->
-    <text x="24" y="106" font-family="Inter, -apple-system, sans-serif" font-size="54" font-weight="800" fill="#FFFFFF" letter-spacing="-2">21°C</text>
+    <text x="24" y="106" font-family="Inter, -apple-system, sans-serif" font-size="54" font-weight="800" fill="#FFFFFF" letter-spacing="-2">23°C</text>
     <text x="166" y="82" font-family="Inter, -apple-system, sans-serif" font-size="17" font-weight="700" fill="#FCA5A5">Overcast</text>
-    <text x="166" y="103" font-family="'Fira Code', ui-monospace, monospace" font-size="12" fill="#CBD5E1">↑27° / ↓18° · Feels like 21°C</text>
+    <text x="166" y="103" font-family="'Fira Code', ui-monospace, monospace" font-size="12" fill="#CBD5E1">↑27° / ↓18° · Feels like 22°C</text>
 
     <!-- Bottom Telemetry Chips -->
     <rect x="24" y="128" width="142" height="28" rx="8" fill="#0d1117" fill-opacity="0.72" stroke="#30363d"/>
-    <text x="36" y="146" font-family="'Fira Code', ui-monospace, monospace" font-size="11" fill="#CBD5E1">Humidity: <tspan fill="#FFFFFF" font-weight="700">77%</tspan></text>
+    <text x="36" y="146" font-family="'Fira Code', ui-monospace, monospace" font-size="11" fill="#CBD5E1">Humidity: <tspan fill="#FFFFFF" font-weight="700">49%</tspan></text>
 
     <rect x="176" y="128" width="150" height="28" rx="8" fill="#0d1117" fill-opacity="0.72" stroke="#30363d"/>
-    <text x="188" y="146" font-family="'Fira Code', ui-monospace, monospace" font-size="11" fill="#CBD5E1">Wind: <tspan fill="#FFFFFF" font-weight="700">12 km/h</tspan></text>
+    <text x="188" y="146" font-family="'Fira Code', ui-monospace, monospace" font-size="11" fill="#CBD5E1">Wind: <tspan fill="#FFFFFF" font-weight="700">11 km/h</tspan></text>
 
     <rect x="336" y="128" width="160" height="28" rx="8" fill="#0d1117" fill-opacity="0.72" stroke="#30363d"/>
     <text x="348" y="146" font-family="'Fira Code', ui-monospace, monospace" font-size="11" fill="#94A3B8">Open-Meteo · <tspan fill="#F87171" font-weight="700">IST</tspan></text>
