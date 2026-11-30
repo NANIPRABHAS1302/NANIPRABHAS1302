@@ -23,9 +23,9 @@ Pre-final year B.Tech CSE (AI &amp; ML) student at **CHRIST (Deemed to be Univer
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/where-i-am.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/where-i-am-light.svg" />
-    <img src="assets/where-i-am.svg" width="100%" alt="World map highlighting India with Bengaluru marker, local IST time, live Open-Meteo weather, and GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://naniprabhas1302.vercel.app/api/where-i-am?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://naniprabhas1302.vercel.app/api/where-i-am?theme=light" />
+    <img src="https://naniprabhas1302.vercel.app/api/where-i-am?theme=dark" width="100%" alt="World map highlighting India with Bengaluru marker, live IST time, live Open-Meteo weather, and GitHub stats" />
   </picture>
 </p>
 

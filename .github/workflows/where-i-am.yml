@@ -1,15 +1,9 @@
 name: Where I am card
 
 on:
-  schedule:
-    - cron: "7 * * * *"
+  # Hourly schedule disabled now that https://naniprabhas1302.vercel.app/api/where-i-am
+  # serves live-on-load IST time and Open-Meteo weather. Keep workflow_dispatch as static backup.
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "scripts/generate_where_card.mjs"
-      - "scripts/where-i-am.config.json"
-      - "scripts/data/**"
 
 permissions:
   contents: write
