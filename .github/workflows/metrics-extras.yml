@@ -1,0 +1,93 @@
+name: Metrics extras
+
+on:
+  schedule:
+    - cron: "30 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      skyline:
+        description: "Also render the 3D skyline (slow, large file, stays collapsed)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-commits
+  cancel-in-progress: false
+
+jobs:
+  topics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate starred topics icon card
+        continue-on-error: true
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: NANIPRABHAS1302
+          template: classic
+          filename: assets/metrics/topics.svg
+          committer_branch: main
+          output_condition: data-changed
+          base: ""
+          config_timezone: Asia/Kolkata
+          plugin_topics: yes
+          plugin_topics_mode: icons
+          plugin_topics_sort: stars
+          plugin_topics_limit: 20
+
+  skyline:
+    needs: [topics]
+    if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' && inputs.skyline }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate 3D contribution skyline (manual opt-in)
+        continue-on-error: true
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: NANIPRABHAS1302
+          template: classic
+          filename: assets/metrics/skyline.svg
+          committer_branch: main
+          output_condition: data-changed
+          base: ""
+          config_timezone: Asia/Kolkata
+          plugin_skyline: yes
+          plugin_skyline_year: 2026
+          plugin_skyline_frames: 40
+          plugin_skyline_quality: 0.5
+
+  repo-cards:
+    needs: [skyline]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        repo:
+          - TraceRecover
+          - superr-selector-s2
+          - UrbanShield-AI
+          - GlucoTwin-AI
+          - medical-equipment-failure
+          - waste-classification-research
+    steps:
+      - name: Generate compact repository metrics card
+        continue-on-error: true
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: NANIPRABHAS1302
+          repo: ${{ matrix.repo }}
+          template: repository
+          filename: assets/repos/${{ matrix.repo }}.svg
+          committer_branch: main
+          output_condition: data-changed
+          config_timezone: Asia/Kolkata
+          plugin_languages: yes
+          plugin_lines: yes
+          plugin_followup: yes

@@ -1,12 +1,9 @@
 name: GitHub Metrics
 
 on:
-  # Refresh every 3 hours
   schedule:
-    - cron: "0 */3 * * *"
-  # Allow manual runs from the Actions tab
+    - cron: "0 */6 * * *"
   workflow_dispatch:
-  # Re-run when this workflow changes
   push:
     branches: [main]
     paths:
@@ -15,55 +12,44 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-commits
+  cancel-in-progress: false
+
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
     steps:
-      - uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # latest
+      - name: Generate main lowlighter GitHub metrics dashboard
+        continue-on-error: true
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # latest
         with:
-          # Classic Personal Access Token stored as repository secret METRICS_TOKEN
-          # Required scopes: public_repo, read:org, read:user (add repo for private stats)
           token: ${{ secrets.METRICS_TOKEN }}
-
-          # Output SVG committed to repository root
           filename: github-metrics.svg
           committer_branch: main
-
+          output_condition: data-changed
           user: NANIPRABHAS1302
           template: classic
-          # Wide multi-column layout matching the lowlighter/metrics dashboard design
           config_display: large
           config_timezone: Asia/Kolkata
           config_order: base, metadata, isocalendar, topics, languages, lines
           config_padding: 8, 10%
-
-          # Core GitHub profile overview blocks
           base: header, activity, community, repositories, metadata
           base_indepth: yes
           repositories_forks: no
           repositories_affiliations: owner, collaborator
-
-          # 3D Isometric Contributions Calendar + Streak
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-
-          # Disabled to prevent rate-limit / API errors in generated SVG
           plugin_habits: no
           plugin_pagespeed: no
-
-          # Mastered Technologies & Topics icon grid
           plugin_topics: yes
           plugin_topics_mode: mastered
           plugin_topics_sort: stars
           plugin_topics_limit: 0
-
-          # Most Used Languages bar & breakdown
           plugin_languages: yes
           plugin_languages_ignored: html, css, jupyter notebook
           plugin_languages_details: bytes-size, percentage
           plugin_languages_sections: most-used
           plugin_languages_limit: 8
-
-          # Lines added / removed across repositories
           plugin_lines: yes
           plugin_lines_history_limit: 1

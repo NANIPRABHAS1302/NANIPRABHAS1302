@@ -1,12 +1,14 @@
 name: Sync Profile README from Portfolio Registry
 
 on:
-  schedule:
-    - cron: "30 2 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: profile-commits
+  cancel-in-progress: false
 
 jobs:
   sync-profile:
@@ -41,5 +43,6 @@ jobs:
           git add README.md
           if ! git diff --cached --quiet; then
             git commit -m "chore: sync verified projects & research from portfolio registry"
-            git push
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
