@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="whereTitle-light whereDesc-light">
-  <title id="whereTitle-light">Bengaluru, India · 12:57 IST · 26°C Mostly clear</title>
-  <desc id="whereDesc-light">World map highlighting India with a marker on Bengaluru, showing local IST time, Open-Meteo weather, and live GitHub repository statistics for NANIPRABHAS1302.</desc>
+  <title id="whereTitle-light">Bengaluru, India · 14:07 IST · 19°C Partly cloudy</title>
+  <desc id="whereDesc-light">World map highlighting India with a marker on Bengaluru, showing hourly synced IST time, Open-Meteo weather, and GitHub repository statistics for NANIPRABHAS1302.</desc>
   <defs>
     <radialGradient id="aura-light" cx="71.3%" cy="43.6%" r="45%">
       <stop offset="0" stop-color="#dc2626" stop-opacity=".14"/><stop offset="1" stop-color="#dc2626" stop-opacity="0"/>
@@ -37,30 +37,31 @@
     <rect x="16" y="404" width="928" height="120" rx="16" fill="#ffffff" fill-opacity=".94" stroke="#cbd5e1"/>
     <rect x="16" y="404" width="928" height="2" fill="#dc2626" fill-opacity=".8"/>
 
-    <!-- time -->
-    <text x="38" y="432" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="1.5" fill="#475569">LOCAL TIME · BENGALURU</text>
-    <text x="38" y="478" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="44" font-weight="700" fill="#0f172a">12<tspan fill="#dc2626">:</tspan>57</text>
-    <text x="38" y="500" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#475569">Mon 30 Nov · IST · synced hourly</text>
+    <!-- time (x=34..238) -->
+    <text x="34" y="430" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="1.3" fill="#475569">LOCAL TIME · MON 30 NOV</text>
+    <text x="34" y="478" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="44" font-weight="700" fill="#0f172a">14<tspan fill="#dc2626">:</tspan>07</text>
+    <text x="34" y="502" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#475569">IST · synced hourly</text>
 
-    <!-- weather -->
-    <line x1="232" y1="424" x2="232" y2="504" stroke="#cbd5e1"/>
-    <g transform="translate(246,430) scale(1.05)"><g><circle cx="30" cy="30" r="11" fill="#d97706"/><g stroke="#d97706" stroke-width="2.5" stroke-linecap="round"><line x1="46.0" y1="30.0" x2="51.0" y2="30.0"/><line x1="41.3" y1="41.3" x2="44.8" y2="44.8"/><line x1="30.0" y1="46.0" x2="30.0" y2="51.0"/><line x1="18.7" y1="41.3" x2="15.2" y2="44.8"/><line x1="14.0" y1="30.0" x2="9.0" y2="30.0"/><line x1="18.7" y1="18.7" x2="15.2" y2="15.2"/><line x1="30.0" y1="14.0" x2="30.0" y2="9.0"/><line x1="41.3" y1="18.7" x2="44.8" y2="15.2"/><animateTransform attributeName="transform" type="rotate" from="0 30 30" to="360 30 30" dur="24s" repeatCount="indefinite"/></g></g></g>
-    <text x="322" y="466" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" font-weight="700" fill="#0f172a">26°<tspan font-size="18" fill="#475569">C</tspan></text>
-    <text x="322" y="486" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#dc2626">Mostly clear</text>
-    <text x="322" y="504" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#475569">↑27° ↓16° · feels 26°</text>
-    <text x="442" y="486" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#475569">HUMIDITY 24%</text>
-    <text x="442" y="504" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#475569">WIND 9 km/h</text>
+    <!-- weather (x=238..604 — generous horizontal gap between feels and HUMIDITY/WIND) -->
+    <line x1="238" y1="424" x2="238" y2="504" stroke="#cbd5e1"/>
+    <g transform="translate(250,432) scale(1.02)"><g><circle cx="24" cy="24" r="9" fill="#d97706"/><g stroke="#d97706" stroke-width="2.5" stroke-linecap="round"><line x1="38.0" y1="24.0" x2="43.0" y2="24.0"/><line x1="33.9" y1="33.9" x2="37.4" y2="37.4"/><line x1="24.0" y1="38.0" x2="24.0" y2="43.0"/><line x1="14.1" y1="33.9" x2="10.6" y2="37.4"/><line x1="10.0" y1="24.0" x2="5.0" y2="24.0"/><line x1="14.1" y1="14.1" x2="10.6" y2="10.6"/><line x1="24.0" y1="10.0" x2="24.0" y2="5.0"/><line x1="33.9" y1="14.1" x2="37.4" y2="10.6"/><animateTransform attributeName="transform" type="rotate" from="0 24 24" to="360 24 24" dur="24s" repeatCount="indefinite"/></g></g><g><animateTransform attributeName="transform" type="translate" values="-2 0;3 0;-2 0" dur="7s" repeatCount="indefinite"/><g fill="#94a3b8"><circle cx="22" cy="34" r="12"/><circle cx="36" cy="28" r="15"/><circle cx="48" cy="36" r="10"/><rect x="14" y="34" width="42" height="12" rx="6"/></g></g></g>
+    <text x="324" y="464" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" fill="#0f172a">19°<tspan font-size="18" fill="#475569">C</tspan></text>
+    <text x="324" y="485" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#dc2626">Partly cloudy</text>
+    <text x="324" y="503" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#475569">↑26° ↓16° · feels 19°</text>
+    <text x="488" y="430" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="1.3" fill="#475569">BENGALURU</text>
+    <text x="488" y="485" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#475569">HUMIDITY 74%</text>
+    <text x="488" y="503" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#475569">WIND 8 km/h</text>
 
-    <!-- github stats -->
-    <line x1="568" y1="424" x2="568" y2="504" stroke="#cbd5e1"/>
-    <text x="588" y="476" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="28" font-weight="700" fill="#1e293b">37</text><text x="588" y="496" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="1.5" fill="#475569">REPOS</text>
-    <text x="660" y="476" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="28" font-weight="700" fill="#1e293b">33</text><text x="660" y="496" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="1.5" fill="#475569">STARS</text>
-    <text x="588" y="432" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="1.5" fill="#475569">GITHUB</text>
+    <!-- github stats (x=604..754) -->
+    <line x1="604" y1="424" x2="604" y2="504" stroke="#cbd5e1"/>
+    <text x="620" y="430" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="1.3" fill="#475569">GITHUB</text>
+    <text x="620" y="476" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="27" font-weight="700" fill="#1e293b">38</text><text x="620" y="498" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="1.4" fill="#475569">REPOS</text>
+    <text x="690" y="476" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="27" font-weight="700" fill="#1e293b">31</text><text x="690" y="498" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="1.4" fill="#475569">STARS</text>
 
-    <!-- recently active repos -->
-    <line x1="750" y1="424" x2="750" y2="504" stroke="#cbd5e1"/>
-    <text x="768" y="432" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="1.5" fill="#475569">RECENTLY ACTIVE</text>
-    <text x="768" y="462" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#1e293b">GlucoTwin-AI</text><text x="928" y="462" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#475569">2m ago</text><text x="768" y="481" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#1e293b">UrbanShield-AI</text><text x="928" y="481" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#475569">2m ago</text><text x="768" y="500" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#1e293b">superr-selector-…</text><text x="928" y="500" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#475569">2m ago</text>
+    <!-- recently active repos (x=754..944) -->
+    <line x1="754" y1="424" x2="754" y2="504" stroke="#cbd5e1"/>
+    <text x="770" y="430" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="1.3" fill="#475569">RECENTLY ACTIVE</text>
+    <text x="770" y="462" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#1e293b">TraceRecover</text><text x="930" y="462" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#475569">1m ago</text><text x="770" y="481" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#1e293b">superr-selecto…</text><text x="930" y="481" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#475569">45h ago</text><text x="770" y="500" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#1e293b">medical-equipm…</text><text x="930" y="500" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#475569">10d ago</text>
   </g>
   <rect x=".5" y=".5" width="959" height="539" rx="18" fill="none" stroke="#cbd5e1"/>
 </svg>

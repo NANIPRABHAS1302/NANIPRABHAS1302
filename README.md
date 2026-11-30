@@ -11,7 +11,8 @@
   <a href="https://www.linkedin.com/in/lakshmi-narasimha-reddy-104972282/"><img src="assets/badges/link-linkedin.svg" height="36" alt="LinkedIn — Connect with Nani" /></a>&nbsp;
   <a href="https://orcid.org/0009-0001-6721-2855"><img src="assets/badges/link-orcid.svg" height="36" alt="ORCID — 0009-0001-6721-2855" /></a>&nbsp;
   <a href="mailto:naniprabhas1302@gmail.com"><img src="assets/badges/link-email.svg" height="36" alt="Email — naniprabhas1302@gmail.com" /></a>&nbsp;
-  <img src="assets/badges/live-stats.svg" height="36" alt="Live GitHub repository and star statistics" />
+  <img src="assets/badges/live-stats.svg" height="36" alt="Live GitHub repository and star statistics" />&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=NANIPRABHAS1302&color=ef4444&style=flat-square&label=PROFILE+VIEWS" height="36" alt="Profile views counter for NANIPRABHAS1302" />
 </p>
 
 Pre-final year B.Tech CSE (AI &amp; ML) student at **CHRIST (Deemed to be University), Bengaluru** targeting 2026–27 AI/ML and software engineering internships. Focused on **self-healing LLM agents**, **Multi-Agent Reinforcement Learning (MARL)**, **explainable computer vision**, and **production full-stack systems (FastAPI, Flask, React, Node.js)**. Co-author of an accepted **AIR 2026 (Springer LNNS)** paper and presenter at **SACSCJ 2026**.

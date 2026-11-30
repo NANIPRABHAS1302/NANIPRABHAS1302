@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/where-i-am.mjs": {
+      "includeFiles": "{scripts/where-i-am.config.json,scripts/data/world-countries.json,tests/fixtures/*.json}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/where-i-am.svg",
+      "destination": "/api/where-i-am"
+    }
+  ]
+}

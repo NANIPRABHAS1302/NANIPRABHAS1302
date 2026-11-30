@@ -6,7 +6,8 @@
  * local IST time, live Open-Meteo weather (no API key), and live GitHub repo stats.
  *
  * Pure SVG + SMIL/CSS (zero <script>, respects prefers-reduced-motion, < 150 KB).
- * Fail-safe: preserves previous SVGs on API timeout/outage and exits 0.
+ * Reusable both as a CLI generator (static hourly fallback) and as an imported
+ * renderer for the Vercel live-on-load serverless endpoint (api/where-i-am.mjs).
  *
  * Usage:
  *   node scripts/generate_where_card.mjs
@@ -19,26 +20,42 @@ import { fileURLToPath } from "node:url";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, "..");
-const args = process.argv.slice(2);
-const argVal = (n) => {
-  const i = args.indexOf(`--${n}`);
-  return i >= 0 ? args[i + 1] : undefined;
-};
-const fixturesDir = argVal("fixtures");
-const outDirOverride = argVal("out-dir");
-const configPath = resolve(argVal("config") ?? join(HERE, "where-i-am.config.json"));
-const cfg = JSON.parse(readFileSync(configPath, "utf8"));
-const world = JSON.parse(readFileSync(join(HERE, "data", "world-countries.json"), "utf8"));
+const DEFAULT_CONFIG_PATH = join(HERE, "where-i-am.config.json");
+const DEFAULT_WORLD_PATH = join(HERE, "data", "world-countries.json");
+const DEFAULT_FIXTURES_DIR = join(ROOT, "tests", "fixtures");
 
-const FETCH_TIMEOUT_MS = 8000;
+let cachedWorld = null;
+let cachedDefaultConfig = null;
+
+export function loadConfig(configPath = DEFAULT_CONFIG_PATH) {
+  if (configPath === DEFAULT_CONFIG_PATH && cachedDefaultConfig) {
+    return cachedDefaultConfig;
+  }
+  const parsed = JSON.parse(readFileSync(resolve(configPath), "utf8"));
+  if (configPath === DEFAULT_CONFIG_PATH) cachedDefaultConfig = parsed;
+  return parsed;
+}
+
+export function loadWorldData(worldPath = DEFAULT_WORLD_PATH) {
+  if (worldPath === DEFAULT_WORLD_PATH && cachedWorld) return cachedWorld;
+  const parsed = JSON.parse(readFileSync(resolve(worldPath), "utf8"));
+  if (worldPath === DEFAULT_WORLD_PATH) cachedWorld = parsed;
+  return parsed;
+}
+
+export function loadFixtureData(fixturesDir = DEFAULT_FIXTURES_DIR) {
+  const dir = resolve(fixturesDir);
+  return {
+    weather: JSON.parse(readFileSync(join(dir, "weather.json"), "utf8")),
+    user: JSON.parse(readFileSync(join(dir, "user.json"), "utf8")),
+    repos: JSON.parse(readFileSync(join(dir, "repos.json"), "utf8"))
+  };
+}
 
 // ---------------------------------------------------------------- data fetch
-async function getJson(url, fixtureName, headers = {}) {
-  if (fixturesDir) {
-    return JSON.parse(readFileSync(join(resolve(fixturesDir), fixtureName), "utf8"));
-  }
+async function fetchJsonWithTimeout(url, { timeoutMs = 8000, headers = {} } = {}) {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
     const res = await fetch(url, {
       headers: { "User-Agent": "where-i-am-card", ...headers },
@@ -51,25 +68,41 @@ async function getJson(url, fixtureName, headers = {}) {
   }
 }
 
-const ghHeaders = process.env.GITHUB_TOKEN
-  ? { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` }
-  : {};
+export async function loadLiveData(
+  cfg = loadConfig(),
+  { fixturesDir, timeoutMs = 8000, token = process.env.GITHUB_TOKEN, fallbackData = null } = {}
+) {
+  if (fixturesDir) {
+    return { ...loadFixtureData(fixturesDir), weatherLive: false, githubLive: false };
+  }
 
-async function loadData() {
+  const ghHeaders = token ? { Authorization: `Bearer ${token}` } : {};
   const wUrl =
     `https://api.open-meteo.com/v1/forecast?latitude=${cfg.lat}&longitude=${cfg.lon}` +
     `&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,is_day` +
     `&daily=temperature_2m_max,temperature_2m_min&timezone=${encodeURIComponent(cfg.timezone)}&forecast_days=1`;
-  const [weather, user, repos] = await Promise.all([
-    getJson(wUrl, "weather.json"),
-    getJson(`https://api.github.com/users/${cfg.owner}`, "user.json", ghHeaders),
-    getJson(
+
+  const [wRes, uRes, rRes] = await Promise.allSettled([
+    fetchJsonWithTimeout(wUrl, { timeoutMs }),
+    fetchJsonWithTimeout(`https://api.github.com/users/${cfg.owner}`, { timeoutMs, headers: ghHeaders }),
+    fetchJsonWithTimeout(
       `https://api.github.com/users/${cfg.owner}/repos?per_page=100&type=owner&sort=pushed`,
-      "repos.json",
-      ghHeaders
+      { timeoutMs, headers: ghHeaders }
     )
   ]);
-  return { weather, user, repos };
+
+  const fb = fallbackData || loadFixtureData(DEFAULT_FIXTURES_DIR);
+
+  const weatherLive = wRes.status === "fulfilled";
+  const githubLive = uRes.status === "fulfilled" && rRes.status === "fulfilled";
+
+  return {
+    weather: weatherLive ? wRes.value : fb.weather,
+    user: uRes.status === "fulfilled" ? uRes.value : fb.user,
+    repos: rRes.status === "fulfilled" ? rRes.value : fb.repos,
+    weatherLive,
+    githubLive
+  };
 }
 
 // ---------------------------------------------------------------- helpers
@@ -81,7 +114,7 @@ const esc = (s) =>
     .replace(/"/g, "&quot;");
 const clip = (s, n) => (s.length > n ? s.slice(0, n - 1) + "…" : s);
 
-function project(lon, lat) {
+function project(world, lon, lat) {
   const {
     scale: k,
     translate: [tx, ty]
@@ -118,56 +151,59 @@ const WMO = (code) => {
   return ["Unknown", "cloud"];
 };
 
-const THEMES = {
-  dark: {
-    bg: "#0d1117",
-    land: "#1b222d",
-    landStroke: "#0d1117",
-    border: "#30363d",
-    panelBg: "#0d1117",
-    panelOpacity: ".88",
-    chipBg: "#0d1117",
-    textPrimary: "#ffffff",
-    textBody: "#e6edf3",
-    textMuted: "#8b949e",
-    textChip: "#c9d1d9",
-    accent: cfg.accent || "#ef4444",
-    liveDot: "#3fb950",
-    markerCenter: "#ffffff",
-    cloudMain: "#8b949e",
-    cloudLight: "#9aa4b0",
-    cloudDark: "#6e7681",
-    moonFill: "#e6edf3",
-    rainColor: "#58a6ff",
-    sunColor: "#f5b83d",
-    auraOpacity: ".22",
-    showNightStars: true
-  },
-  light: {
-    bg: "#f8fafc",
-    land: "#cbd5e1",
-    landStroke: "#f8fafc",
-    border: "#cbd5e1",
-    panelBg: "#ffffff",
-    panelOpacity: ".94",
-    chipBg: "#ffffff",
-    textPrimary: "#0f172a",
-    textBody: "#1e293b",
-    textMuted: "#475569",
-    textChip: "#1e293b",
-    accent: cfg.accentLight || "#dc2626",
-    liveDot: "#059669",
-    markerCenter: "#ffffff",
-    cloudMain: "#64748b",
-    cloudLight: "#94a3b8",
-    cloudDark: "#475569",
-    moonFill: "#334155",
-    rainColor: "#0284c7",
-    sunColor: "#d97706",
-    auraOpacity: ".14",
-    showNightStars: false
-  }
-};
+function getTheme(mode, cfg) {
+  const palettes = {
+    dark: {
+      bg: "#0d1117",
+      land: "#1b222d",
+      landStroke: "#0d1117",
+      border: "#30363d",
+      panelBg: "#0d1117",
+      panelOpacity: ".88",
+      chipBg: "#0d1117",
+      textPrimary: "#ffffff",
+      textBody: "#e6edf3",
+      textMuted: "#8b949e",
+      textChip: "#c9d1d9",
+      accent: cfg.accent || "#ef4444",
+      liveDot: "#3fb950",
+      markerCenter: "#ffffff",
+      cloudMain: "#8b949e",
+      cloudLight: "#9aa4b0",
+      cloudDark: "#6e7681",
+      moonFill: "#e6edf3",
+      rainColor: "#58a6ff",
+      sunColor: "#f5b83d",
+      auraOpacity: ".22",
+      showNightStars: true
+    },
+    light: {
+      bg: "#f8fafc",
+      land: "#cbd5e1",
+      landStroke: "#f8fafc",
+      border: "#cbd5e1",
+      panelBg: "#ffffff",
+      panelOpacity: ".94",
+      chipBg: "#ffffff",
+      textPrimary: "#0f172a",
+      textBody: "#1e293b",
+      textMuted: "#475569",
+      textChip: "#1e293b",
+      accent: cfg.accentLight || "#dc2626",
+      liveDot: "#059669",
+      markerCenter: "#ffffff",
+      cloudMain: "#64748b",
+      cloudLight: "#94a3b8",
+      cloudDark: "#475569",
+      moonFill: "#334155",
+      rainColor: "#0284c7",
+      sunColor: "#d97706",
+      auraOpacity: ".14",
+      showNightStars: false
+    }
+  };
+  return palettes[mode === "light" ? "light" : "dark"];
+}
 
 // ---------------------------------------------------------------- weather icon
 function weatherIcon(kind, isDay, t) {
@@ -232,9 +268,18 @@ function weatherIcon(kind, isDay, t) {
 }
 
 // ---------------------------------------------------------------- build svg
-function build({ weather, user, repos }, mode = "dark") {
-  const t = THEMES[mode] || THEMES.dark;
-  const now = new Date();
+export function renderWhereCard(
+  { weather, user, repos },
+  {
+    mode = "dark",
+    live = false,
+    cfg = loadConfig(),
+    world = loadWorldData(),
+    now = new Date()
+  } = {}
+) {
+  const safeMode = mode === "light" ? "light" : "dark";
+  const t = getTheme(safeMode, cfg);
   const W = 960;
   const H = 540;
   const cur = weather.current;
@@ -253,9 +298,9 @@ function build({ weather, user, repos }, mode = "dark") {
     day: "2-digit",
     month: "short"
   }).format(now);
-  const [mx, my] = project(cfg.lon, cfg.lat);
+  const [mx, my] = project(world, cfg.lon, cfg.lat);
 
-  const own = repos.filter((r) => !r.fork);
+  const own = (Array.isArray(repos) ? repos : []).filter((r) => !r.fork);
   const stars = own.reduce((s, r) => s + (r.stargazers_count || 0), 0);
   const active = [...own]
     .filter((r) => r.name.toLowerCase() !== cfg.owner.toLowerCase())
@@ -266,7 +311,7 @@ function build({ weather, user, repos }, mode = "dark") {
     .map((c) => {
       const hit = c.id === cfg.countryId;
       return hit
-        ? `<path d="${c.d}" fill="${t.accent}" fill-opacity=".82" stroke="${t.accent}" stroke-width="1" filter="url(#glow-${mode})"/>`
+        ? `<path d="${c.d}" fill="${t.accent}" fill-opacity=".82" stroke="${t.accent}" stroke-width="1" filter="url(#glow-${safeMode})"/>`
         : `<path d="${c.d}" fill="${t.land}" stroke="${t.landStroke}" stroke-width=".6"/>`;
     })
     .join("");
@@ -283,30 +328,33 @@ function build({ weather, user, repos }, mode = "dark") {
   const mono = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace";
   const sans = "'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
   const stat = (x, num, lab) =>
-    `<text x="${x}" y="476" font-family="${mono}" font-size="28" font-weight="700" fill="${t.textBody}">${num}</text>` +
-    `<text x="${x}" y="496" font-family="${mono}" font-size="10" letter-spacing="1.5" fill="${t.textMuted}">${lab}</text>`;
+    `<text x="${x}" y="476" font-family="${mono}" font-size="27" font-weight="700" fill="${t.textBody}">${num}</text>` +
+    `<text x="${x}" y="498" font-family="${mono}" font-size="10" letter-spacing="1.4" fill="${t.textMuted}">${lab}</text>`;
 
   const repoRows = active
     .map(
       (r, i) =>
-        `<text x="768" y="${462 + i * 19}" font-family="${mono}" font-size="11.5" fill="${t.textBody}">${esc(clip(r.name, 17))}</text>` +
-        `<text x="928" y="${462 + i * 19}" text-anchor="end" font-family="${mono}" font-size="10" fill="${t.textMuted}">${esc(ago(r.pushed_at, now))}</text>`
+        `<text x="770" y="${462 + i * 19}" font-family="${mono}" font-size="11" fill="${t.textBody}">${esc(clip(r.name, 15))}</text>` +
+        `<text x="930" y="${462 + i * 19}" text-anchor="end" font-family="${mono}" font-size="10" fill="${t.textMuted}">${esc(ago(r.pushed_at, now))}</text>`
     )
     .join("");
 
-  const titleId = `whereTitle-${mode}`;
-  const descId = `whereDesc-${mode}`;
+  const titleId = `whereTitle-${safeMode}`;
+  const descId = `whereDesc-${safeMode}`;
+  const timeFooterText = live
+    ? `live ${cfg.timezoneLabel} • live weather`
+    : `${cfg.timezoneLabel} · synced hourly`;
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="${titleId} ${descId}">
   <title id="${titleId}">${esc(cfg.city)}, ${esc(cfg.countryName)} · ${time} ${esc(cfg.timezoneLabel)} · ${Math.round(cur.temperature_2m)}°C ${esc(label)}</title>
-  <desc id="${descId}">World map highlighting ${esc(cfg.countryName)} with a marker on ${esc(cfg.city)}, showing local ${esc(cfg.timezoneLabel)} time, Open-Meteo weather, and live GitHub repository statistics for ${esc(cfg.owner)}.</desc>
+  <desc id="${descId}">World map highlighting ${esc(cfg.countryName)} with a marker on ${esc(cfg.city)}, showing ${live ? "live" : "hourly synced"} ${esc(cfg.timezoneLabel)} time, Open-Meteo weather, and GitHub repository statistics for ${esc(cfg.owner)}.</desc>
   <defs>
-    <radialGradient id="aura-${mode}" cx="${((mx / W) * 100).toFixed(1)}%" cy="${((my / H) * 100).toFixed(1)}%" r="45%">
+    <radialGradient id="aura-${safeMode}" cx="${((mx / W) * 100).toFixed(1)}%" cy="${((my / H) * 100).toFixed(1)}%" r="45%">
       <stop offset="0" stop-color="${t.accent}" stop-opacity="${t.auraOpacity}"/><stop offset="1" stop-color="${t.accent}" stop-opacity="0"/>
     </radialGradient>
-    <filter id="glow-${mode}" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <clipPath id="card-${mode}"><rect width="${W}" height="${H}" rx="18"/></clipPath>
+    <filter id="glow-${safeMode}" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="card-${safeMode}"><rect width="${W}" height="${H}" rx="18"/></clipPath>
     <style>
       .pulse-ring { transform-origin: ${mx.toFixed(1)}px ${my.toFixed(1)}px; }
       @media (prefers-reduced-motion: reduce) {
@@ -314,9 +362,9 @@ function build({ weather, user, repos }, mode = "dark") {
       }
     </style>
   </defs>
-  <g clip-path="url(#card-${mode})">
+  <g clip-path="url(#card-${safeMode})">
     <rect width="${W}" height="${H}" fill="${t.bg}"/>
-    <rect width="${W}" height="${H}" fill="url(#aura-${mode})"/>
+    <rect width="${W}" height="${H}" fill="url(#aura-${safeMode})"/>
     ${starsBg}
     <g transform="translate(0,6)">${countries}</g>
     <g transform="translate(0,6)">
@@ -336,29 +384,30 @@ function build({ weather, user, repos }, mode = "dark") {
     <rect x="16" y="404" width="928" height="120" rx="16" fill="${t.panelBg}" fill-opacity="${t.panelOpacity}" stroke="${t.border}"/>
     <rect x="16" y="404" width="928" height="2" fill="${t.accent}" fill-opacity=".8"/>
 
-    <!-- time -->
-    <text x="38" y="432" font-family="${mono}" font-size="10" letter-spacing="1.5" fill="${t.textMuted}">LOCAL TIME · ${esc(cfg.city.toUpperCase())}</text>
-    <text x="38" y="478" font-family="${mono}" font-size="44" font-weight="700" fill="${t.textPrimary}">${time.slice(0, 2)}<tspan fill="${t.accent}">:</tspan>${time.slice(3)}</text>
-    <text x="38" y="500" font-family="${mono}" font-size="11" fill="${t.textMuted}">${esc(date)} · ${esc(cfg.timezoneLabel)} · synced hourly</text>
+    <!-- time (x=34..238) -->
+    <text x="34" y="430" font-family="${mono}" font-size="10" letter-spacing="1.3" fill="${t.textMuted}">LOCAL TIME · ${esc(date.toUpperCase())}</text>
+    <text x="34" y="478" font-family="${mono}" font-size="44" font-weight="700" fill="${t.textPrimary}">${time.slice(0, 2)}<tspan fill="${t.accent}">:</tspan>${time.slice(3)}</text>
+    <text x="34" y="502" font-family="${mono}" font-size="10.5" fill="${t.textMuted}">${esc(timeFooterText)}</text>
 
-    <!-- weather -->
-    <line x1="232" y1="424" x2="232" y2="504" stroke="${t.border}"/>
-    <g transform="translate(246,430) scale(1.05)">${weatherIcon(kind, !!cur.is_day, t)}</g>
-    <text x="322" y="466" font-family="${mono}" font-size="38" font-weight="700" fill="${t.textPrimary}">${Math.round(cur.temperature_2m)}°<tspan font-size="18" fill="${t.textMuted}">C</tspan></text>
-    <text x="322" y="486" font-family="${sans}" font-size="14" font-weight="600" fill="${t.accent}">${esc(label)}</text>
-    <text x="322" y="504" font-family="${mono}" font-size="10.5" fill="${t.textMuted}">↑${Math.round(day.temperature_2m_max[0])}° ↓${Math.round(day.temperature_2m_min[0])}° · feels ${Math.round(cur.apparent_temperature)}°</text>
-    <text x="442" y="486" font-family="${mono}" font-size="10.5" fill="${t.textMuted}">HUMIDITY ${Math.round(cur.relative_humidity_2m)}%</text>
-    <text x="442" y="504" font-family="${mono}" font-size="10.5" fill="${t.textMuted}">WIND ${Math.round(cur.wind_speed_10m)} km/h</text>
+    <!-- weather (x=238..604 — generous horizontal gap between feels and HUMIDITY/WIND) -->
+    <line x1="238" y1="424" x2="238" y2="504" stroke="${t.border}"/>
+    <g transform="translate(250,432) scale(1.02)">${weatherIcon(kind, !!cur.is_day, t)}</g>
+    <text x="324" y="464" font-family="${mono}" font-size="36" font-weight="700" fill="${t.textPrimary}">${Math.round(cur.temperature_2m)}°<tspan font-size="18" fill="${t.textMuted}">C</tspan></text>
+    <text x="324" y="485" font-family="${sans}" font-size="13.5" font-weight="600" fill="${t.accent}">${esc(label)}</text>
+    <text x="324" y="503" font-family="${mono}" font-size="10" fill="${t.textMuted}">↑${Math.round(day.temperature_2m_max[0])}° ↓${Math.round(day.temperature_2m_min[0])}° · feels ${Math.round(cur.apparent_temperature)}°</text>
+    <text x="488" y="430" font-family="${mono}" font-size="10" letter-spacing="1.3" fill="${t.textMuted}">${esc(cfg.city.toUpperCase())}</text>
+    <text x="488" y="485" font-family="${mono}" font-size="10" fill="${t.textMuted}">HUMIDITY ${Math.round(cur.relative_humidity_2m)}%</text>
+    <text x="488" y="503" font-family="${mono}" font-size="10" fill="${t.textMuted}">WIND ${Math.round(cur.wind_speed_10m)} km/h</text>
 
-    <!-- github stats -->
-    <line x1="568" y1="424" x2="568" y2="504" stroke="${t.border}"/>
-    ${stat(588, user.public_repos, "REPOS")}
-    ${stat(660, stars, "STARS")}
-    <text x="588" y="432" font-family="${mono}" font-size="10" letter-spacing="1.5" fill="${t.textMuted}">GITHUB</text>
+    <!-- github stats (x=604..754) -->
+    <line x1="604" y1="424" x2="604" y2="504" stroke="${t.border}"/>
+    <text x="620" y="430" font-family="${mono}" font-size="10" letter-spacing="1.3" fill="${t.textMuted}">GITHUB</text>
+    ${stat(620, user.public_repos, "REPOS")}
+    ${stat(690, stars, "STARS")}
 
-    <!-- recently active repos -->
-    <line x1="750" y1="424" x2="750" y2="504" stroke="${t.border}"/>
-    <text x="768" y="432" font-family="${mono}" font-size="10" letter-spacing="1.5" fill="${t.textMuted}">RECENTLY ACTIVE</text>
+    <!-- recently active repos (x=754..944) -->
+    <line x1="754" y1="424" x2="754" y2="504" stroke="${t.border}"/>
+    <text x="770" y="430" font-family="${mono}" font-size="10" letter-spacing="1.3" fill="${t.textMuted}">RECENTLY ACTIVE</text>
     ${repoRows}
   </g>
   <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="18" fill="none" stroke="${t.border}"/>
@@ -366,37 +415,58 @@ function build({ weather, user, repos }, mode = "dark") {
 `;
 }
 
-// ---------------------------------------------------------------- main
-const darkOut = outDirOverride
-  ? resolve(outDirOverride, basename(cfg.output))
-  : resolve(ROOT, cfg.output);
-const lightOut = outDirOverride
-  ? resolve(outDirOverride, basename(cfg.outputLight || "where-i-am-light.svg"))
-  : resolve(ROOT, cfg.outputLight || "assets/where-i-am-light.svg");
+// ---------------------------------------------------------------- CLI entrypoint
+const isDirectRun =
+  typeof process !== "undefined" &&
+  process.argv[1] &&
+  resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 
-try {
-  const data = await loadData();
-  const darkSvg = build(data, "dark");
-  const lightSvg = build(data, "light");
+if (isDirectRun) {
+  const args = process.argv.slice(2);
+  const argVal = (n) => {
+    const i = args.indexOf(`--${n}`);
+    return i >= 0 ? args[i + 1] : undefined;
+  };
+  const fixturesDir = argVal("fixtures");
+  const outDirOverride = argVal("out-dir");
+  const configPath = argVal("config") ?? DEFAULT_CONFIG_PATH;
+  const liveFlag = args.includes("--live");
+  const cfg = loadConfig(configPath);
+  const world = loadWorldData();
 
-  mkdirSync(dirname(darkOut), { recursive: true });
-  mkdirSync(dirname(lightOut), { recursive: true });
-  writeFileSync(darkOut, darkSvg, "utf8");
-  writeFileSync(lightOut, lightSvg, "utf8");
+  const darkOut = outDirOverride
+    ? resolve(outDirOverride, basename(cfg.output))
+    : resolve(ROOT, cfg.output);
+  const lightOut = outDirOverride
+    ? resolve(outDirOverride, basename(cfg.outputLight || "where-i-am-light.svg"))
+    : resolve(ROOT, cfg.outputLight || "assets/where-i-am-light.svg");
 
-  console.log(
-    JSON.stringify({
-      whereCardOk: true,
-      darkPath: darkOut,
-      darkBytes: Buffer.byteLength(darkSvg, "utf8"),
-      lightPath: lightOut,
-      lightBytes: Buffer.byteLength(lightSvg, "utf8")
-    })
-  );
-} catch (err) {
-  // Fail-safe: preserve previous SVGs if an upstream API is temporarily down.
-  console.warn("where-i-am card not updated (keeping previous SVGs):", err.message);
-  if (!existsSync(darkOut) || !existsSync(lightOut)) {
-    process.exitCode = 1;
+  try {
+    const data = await loadLiveData(cfg, { fixturesDir });
+    if (!fixturesDir && !data.weatherLive && !data.githubLive) {
+      throw new Error("Both Open-Meteo and GitHub APIs were unreachable");
+    }
+    const darkSvg = renderWhereCard(data, { mode: "dark", live: liveFlag, cfg, world });
+    const lightSvg = renderWhereCard(data, { mode: "light", live: liveFlag, cfg, world });
+
+    mkdirSync(dirname(darkOut), { recursive: true });
+    mkdirSync(dirname(lightOut), { recursive: true });
+    writeFileSync(darkOut, darkSvg, "utf8");
+    writeFileSync(lightOut, lightSvg, "utf8");
+
+    console.log(
+      JSON.stringify({
+        whereCardOk: true,
+        darkPath: darkOut,
+        darkBytes: Buffer.byteLength(darkSvg, "utf8"),
+        lightPath: lightOut,
+        lightBytes: Buffer.byteLength(lightSvg, "utf8")
+      })
+    );
+  } catch (err) {
+    console.warn("where-i-am card not updated (keeping previous SVGs):", err.message);
+    if (!existsSync(darkOut) || !existsSync(lightOut)) {
+      process.exitCode = 1;
+    }
   }
 }
