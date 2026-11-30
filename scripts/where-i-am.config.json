@@ -1,0 +1,15 @@
+{
+  "owner": "NANIPRABHAS1302",
+  "city": "Bengaluru",
+  "countryName": "India",
+  "countryId": "356",
+  "lat": 12.9716,
+  "lon": 77.5946,
+  "timezone": "Asia/Kolkata",
+  "timezoneLabel": "IST",
+  "accent": "#ef4444",
+  "accentLight": "#dc2626",
+  "output": "assets/where-i-am.svg",
+  "outputLight": "assets/where-i-am-light.svg",
+  "activeRepos": 3
+}
