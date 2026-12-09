@@ -109,3 +109,13 @@ Pre-final year B.Tech CSE (AI &amp; ML) student at **CHRIST (Deemed to be Univer
 </p>
 
 </details>
+
+## Applied AI Systems & MLOps Suite (v1.0.0)
+
+| System | Domain & Architecture | Stack | Key Evaluation & Telemetry |
+| :--- | :--- | :--- | :--- |
+| **[mcp-dev-orchestrator](https://github.com/NANIPRABHAS1302/mcp-dev-orchestrator)** | Permission-gated MCP v2 server & local agent control plane (`ALLOW` / `REQUIRE_APPROVAL` / `DENY`) with immutable SQLite audit logs | `Python` `MCP SDK v2` `FastAPI` `SQLite` | Path-traversal & read-only SQL guards; **46** unit & integration tests |
+| **[hybrid-browser-agent](https://github.com/NANIPRABHAS1302/hybrid-browser-agent)** | DOM accessibility-tree (`aria_snapshot`) browser agent with Vision fallback & human-in-the-loop pause/resume gates | `Python` `Playwright 1.65` `FastAPI` `SQLite` | Deterministic ARIA ref routing + canvas vision fallback; **40** tests |
+| **[rag-vs-ml-bench](https://github.com/NANIPRABHAS1302/rag-vs-ml-bench)** | Side-by-side evaluation harness comparing classical ML routing against vector RAG synthesis on latency, groundedness, and cost | `Python` `LightGBM` `ChromaDB` `Next.js 15` | **96.7%** LightGBM vs. **90.0%** RAG; **2.1x** faster p50, **431x** lower cost/1k |
+| **[streamguard-mlops](https://github.com/NANIPRABHAS1302/streamguard-mlops)** | Real-time fraud scoring & data-drift monitoring pipeline with cost-sensitive threshold optimization over WebSockets | `Python` `LightGBM` `FastAPI` `WebSockets` | **0.181 ms** inference, **+25 pp** recall lift (`-10.2%` expected loss), live PSI/KS |
+| **[live-multimodal-coach](https://github.com/NANIPRABHAS1302/live-multimodal-coach)** | Bidirectional WebSocket voice, code, and whiteboard coaching studio with real-time rubric scoring | `Next.js 15` `TypeScript` `FastAPI WS` `SQLite` | Sub-250ms local multimodal feedback loop (`p50`/`p95` tracked); **26** tests |
