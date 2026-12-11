@@ -19,6 +19,37 @@ Pre-final year B.Tech CSE (AI &amp; ML) student at **CHRIST (Deemed to be Univer
 
 ---
 
+<table>
+  <tr>
+    <td style="border-left: 4px solid #dc2626; padding-left: 12px;">
+      <strong>ACHIEVEMENTS &amp; RECOGNITION</strong><br />
+      <sub>VERIFIED GITHUB MILESTONES &amp; RESEARCH CREDENTIALS</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="left">
+  <a href="https://github.com/NANIPRABHAS1302?tab=achievements">
+    <img src="./assets/achievements/pull-shark.png" width="72" alt="Pull Shark" />
+  </a>
+  <a href="https://github.com/NANIPRABHAS1302?tab=achievements">
+    <img src="./assets/achievements/yolo.png" width="72" alt="YOLO" />
+  </a>
+  <a href="https://github.com/NANIPRABHAS1302?tab=achievements">
+    <img src="./assets/achievements/quickdraw.png" width="72" alt="Quickdraw" />
+  </a>
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/PULL_SHARK-X2_BUILDER-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark Badge" />
+  <img src="https://img.shields.io/badge/YOLO-SHIPPED_DIRECT-18181b?style=for-the-badge&logo=git&logoColor=dc2626" alt="YOLO Badge" />
+  <img src="https://img.shields.io/badge/QUICKDRAW-FAST_TRIAGE-dc2626?style=for-the-badge&logo=githubactions&logoColor=white" alt="Quickdraw Badge" />
+  <img src="https://img.shields.io/badge/SPRINGER_LNNS-AIR_2026_CO--AUTHOR-18181b?style=for-the-badge&logo=springer&logoColor=dc2626" alt="Springer AIR 2026 Co-Author" />
+  <img src="https://img.shields.io/badge/SACSCJ_2026-CONFERENCE_PRESENTER-dc2626?style=for-the-badge&logo=academia&logoColor=white" alt="SACSCJ 2026 Presenter" />
+</p>
+
+---
+
 <img src="assets/headers/where.svg" width="100%" alt="Location and local time section header" />
 
 <p align="center">
@@ -86,10 +117,7 @@ Pre-final year B.Tech CSE (AI &amp; ML) student at **CHRIST (Deemed to be Univer
 <img src="assets/headers/more.svg" width="100%" alt="Additional analytics and credentials section header" />
 
 #### Additional Analytics (Generated via `metrics-extras.yml`)
-<!-- Uncomment after running the Metrics extras workflow once:
-<p align="center"><img src="assets/metrics/topics.svg" width="100%" alt="Starred GitHub topics rendered as icons" /></p>
-<p align="center"><img src="assets/metrics/skyline.svg" width="100%" alt="3D GitHub contribution skyline" /></p>
--->
+_Topic and skyline cards are optional outputs from the Metrics extras workflow._
 
 - **Live Interactive Portfolio &amp; ATS Resume:** [naniprabhas1302.github.io](https://naniprabhas1302.github.io/) · [1-Page Printable ATS Resume](https://naniprabhas1302.github.io/resume/)
 
