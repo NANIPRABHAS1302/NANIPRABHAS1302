@@ -48,13 +48,15 @@ Pre-final year B.Tech CSE (AI &amp; ML) student at **CHRIST (Deemed to be Univer
   <img src="https://img.shields.io/badge/SACSCJ_2026-CONFERENCE_PRESENTER-dc2626?style=for-the-badge&logo=academia&logoColor=white" alt="SACSCJ 2026 Presenter" />
 </p>
 
+<!-- TARGET-MILESTONES:START -->
 <p align="left">
   <sub><strong>TARGET MILESTONES</strong> · LIVE UNLOCK PROGRESS (REMAINING OBTAINABLE GITHUB ACHIEVEMENTS)</sub><br />
-  <img src="https://img.shields.io/badge/Pair_Extraordinaire-0%2F1_Co--Authored_PR-7f1d1d?style=flat-square&labelColor=18181b&logo=git&logoColor=dc2626" alt="Target Milestone: Pair Extraordinaire (0/1 Co-Authored PR)" />
+  <img src="https://img.shields.io/badge/Pair_Extraordinaire-1%2F1_Pending_Sync-991b1b?style=flat-square&labelColor=18181b&logo=git&logoColor=dc2626" alt="Target Milestone: Pair Extraordinaire (1/1 Co-Authored PR Pending GitHub Sync)" />
   <img src="https://img.shields.io/badge/Galaxy_Brain-0%2F2_Answers-7f1d1d?style=flat-square&labelColor=18181b&logo=github&logoColor=dc2626" alt="Target Milestone: Galaxy Brain (0/2 Accepted Discussion Answers)" />
   <img src="https://img.shields.io/badge/Starstruck-1%2F16_Repo_Stars-991b1b?style=flat-square&labelColor=18181b&logo=github&logoColor=dc2626" alt="Target Milestone: Starstruck (1/16 Stars on Top Repository)" />
   <img src="https://img.shields.io/badge/Public_Sponsor-0%2F1_Sponsor-7f1d1d?style=flat-square&labelColor=18181b&logo=githubsponsors&logoColor=dc2626" alt="Target Milestone: Public Sponsor (0/1 Active Sponsorship)" />
 </p>
+<!-- TARGET-MILESTONES:END -->
 
 ---
 
