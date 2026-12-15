@@ -75,10 +75,6 @@ Pre-final year B.Tech CSE (AI &amp; ML) student at **CHRIST (Deemed to be Univer
 <img src="assets/headers/metrics.svg" width="100%" alt="Live GitHub metrics section header" />
 
 <p align="center">
-  <img src="assets/metrics/metrics-isocalendar.svg" width="760" alt="NANIPRABHAS1302 live 3D isometric full-year GitHub contributions calendar with commit streaks and daily activity" />
-</p>
-
-<p align="center">
   <img src="github-metrics.svg" width="100%" alt="NANIPRABHAS1302 live GitHub metrics dashboard with isometric contribution calendar and language breakdown" />
 </p>
 

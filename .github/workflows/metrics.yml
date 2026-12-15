@@ -21,7 +21,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Generate main lowlighter GitHub metrics dashboard
-        continue-on-error: true
         uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
@@ -32,7 +31,7 @@ jobs:
           template: classic
           config_display: large
           config_timezone: Asia/Kolkata
-          config_order: base, metadata, isocalendar, topics, languages, lines
+          config_order: base, metadata, isocalendar, topics, languages
           config_padding: 8, 10%
           base: header, activity, community, repositories, metadata
           base_indepth: yes
@@ -51,5 +50,4 @@ jobs:
           plugin_languages_details: bytes-size, percentage
           plugin_languages_sections: most-used
           plugin_languages_limit: 8
-          plugin_lines: yes
-          plugin_lines_history_limit: 1
+          plugin_lines: no
