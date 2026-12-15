@@ -78,12 +78,13 @@
     </td>
     <td align="center">
       <a href="https://github.com/NANIPRABHAS1302/agentheal">
-        <img src="https://img.shields.io/badge/AgentHeal--Bench_v1-90.91%25_Pass_|_90.0%25_Recovery-E11D48?style=for-the-badge&amp;labelColor=0D1117" alt="AgentHeal-Bench v1 verified recovery score badge" />
+        <img src="https://raw.githubusercontent.com/NANIPRABHAS1302/agentheal/main/docs/media/dashboard-preview.png" width="300" alt="AgentHeal dark-mode trace timeline and failure heatmap dashboard preview" />
       </a>
     </td>
     <td>
       <a href="https://github.com/NANIPRABHAS1302/agentheal">Repo</a><br />
-      <a href="https://github.com/NANIPRABHAS1302/agentheal/releases/tag/v1.0.0">v1.0.0</a>
+      <a href="https://github.com/NANIPRABHAS1302/agentheal/releases/tag/v1.0.0">v1.0.0</a><br />
+      <a href="https://naniprabhas1302.github.io/projects/agentheal/">Case Study</a>
     </td>
   </tr>
 </table>
