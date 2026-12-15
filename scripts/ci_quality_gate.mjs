@@ -15,6 +15,7 @@ const ROOT = process.cwd();
 const MAX_SVG_BYTES = 150 * 1024; // 150 KB budget
 const COLLAPSED_EXEMPT = new Set([
   "github-metrics.svg",
+  "assets/metrics/metrics-isocalendar.svg",
   "assets/metrics/skyline.svg"
 ]);
 
