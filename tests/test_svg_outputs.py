@@ -130,3 +130,31 @@ def test_ci_mode_exits_nonzero_when_token_missing(monkeypatch: pytest.MonkeyPatc
     with pytest.raises(SystemExit) as exc_info:
         fetch_contributions.main()
     assert exc_info.value.code == 1
+
+
+def test_daily_activity_json_schema_and_public_only() -> None:
+    daily_path = ASSETS / "daily-activity.json"
+    assert daily_path.exists(), "Missing assets/daily-activity.json"
+    data = json.loads(daily_path.read_text(encoding="utf-8"))
+    assert data.get("privacy") == "public_only"
+    for key in ("username", "source", "updated_at_ist", "total_public_contributions", "active_days", "calendar", "days"):
+        assert key in data, f"Missing key '{key}' in daily-activity.json"
+    assert len(data["calendar"]) >= 350
+    for day in data["days"]:
+        assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", day["date"])
+        assert day["total"] > 0
+        assert isinstance(day["repos"], list) and len(day["repos"]) >= 1
+        computed = 0
+        for repo in day["repos"]:
+            assert repo["url"].startswith("https://github.com/")
+            assert isinstance(repo["name"], str) and repo["name"]
+            assert repo["commits"] >= 0 and repo["prs"] >= 0 and repo["issues"] >= 0
+            computed += repo["commits"] + repo["prs"] + repo["issues"]
+        assert computed == day["total"]
+
+
+def test_readme_links_city_svg_to_interactive_skyline() -> None:
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert 'href="https://naniprabhas1302.github.io/skyline/"' in readme
+    assert "assets/contribution-city.svg" in readme
+

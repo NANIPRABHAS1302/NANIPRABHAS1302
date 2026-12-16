@@ -1,0 +1,2680 @@
+{
+  "username": "NANIPRABHAS1302",
+  "source": "github_graphql",
+  "privacy": "public_only",
+  "updated_at_ist": "16 Dec 2026, 12:22 IST",
+  "updated_at_iso": "2026-12-16T12:22:02+05:30",
+  "range_start": "2025-12-14",
+  "range_end": "2026-12-16",
+  "total_public_contributions": 404,
+  "active_days": 39,
+  "public_repos_touched": [
+    ".github",
+    "aegis-mcp",
+    "AgentFlow-AI",
+    "agentheal",
+    "ai-waste-classification-digital-twin",
+    "AI-Workspace",
+    "arena-fps-adaptive-rendering",
+    "campusconnect",
+    "CODSOFT",
+    "drunix-smart-escrow",
+    "FakeNewsAI",
+    "flowpilot-ai",
+    "Formula-1_Pit_Strategist",
+    "gh-grind",
+    "GlucoTwin-AI",
+    "hybrid-browser-agent",
+    "IndustrialGPT",
+    "IndustrialGPT-ET-AI-Hackathon",
+    "IPL-Crunch-26",
+    "live-multimodal-coach",
+    "Major-Project",
+    "MARL-Traffic-Signal-Control",
+    "mars-terrain-seg",
+    "mcp-dev-orchestrator",
+    "NANIPRABHAS1302",
+    "NANIPRABHAS1302.github.io",
+    "QueueCure-AI",
+    "rag-vs-ml-bench",
+    "Responsive-Personal-Portfolio-Website",
+    "Retail-Intelligence-Platform",
+    "Royal-Cipher",
+    "Royal-Task-Manager",
+    "smart-election-guide",
+    "software-development-basic-projects",
+    "streamguard-mlops",
+    "superr-selector-s2",
+    "TaskPilot-AI-AI-Powered-Smart-Project-Task-Planner",
+    "TenderIQ-AI",
+    "TraceRecover",
+    "UrbanShield-AI",
+    "voting-checker",
+    "voting-checker-list",
+    "WebPulse-Intelligence"
+  ],
+  "calendar": [
+    {
+      "date": "2025-12-14",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2025-12-15",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2025-12-16",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2025-12-17",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2025-12-18",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2025-12-19",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2025-12-20",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2025-12-21",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2025-12-22",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2025-12-23",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2025-12-24",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2025-12-25",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2025-12-26",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2025-12-27",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2025-12-28",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2025-12-29",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2025-12-30",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2025-12-31",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-01-01",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-01-02",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-01-03",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-01-04",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-01-05",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-01-06",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-01-07",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-01-08",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-01-09",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-01-10",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-01-11",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-01-12",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-01-13",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-01-14",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-01-15",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-01-16",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-01-17",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-01-18",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-01-19",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-01-20",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-01-21",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-01-22",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-01-23",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-01-24",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-01-25",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-01-26",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-01-27",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-01-28",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-01-29",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-01-30",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-01-31",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-02-01",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-02-02",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-02-03",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-02-04",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-02-05",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-02-06",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-02-07",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-02-08",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-02-09",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-02-10",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-02-11",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-02-12",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-02-13",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-02-14",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-02-15",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-02-16",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-02-17",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-02-18",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-02-19",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-02-20",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-02-21",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-02-22",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-02-23",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-02-24",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-02-25",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-02-26",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-02-27",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-02-28",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-03-01",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-03-02",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-03-03",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-03-04",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-03-05",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-03-06",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-03-07",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-03-08",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-03-09",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-03-10",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-03-11",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-03-12",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-03-13",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-03-14",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-03-15",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-03-16",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-03-17",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-03-18",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-03-19",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-03-20",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-03-21",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-03-22",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-03-23",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-03-24",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-03-25",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-03-26",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-03-27",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-03-28",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-03-29",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-03-30",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-03-31",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-04-01",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-04-02",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-04-03",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-04-04",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-04-05",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-04-06",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-04-07",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-04-08",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-04-09",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-04-10",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-04-11",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-04-12",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-04-13",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-04-14",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-04-15",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-04-16",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-04-17",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-04-18",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-04-19",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-04-20",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-04-21",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-04-22",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-04-23",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-04-24",
+      "weekday": 5,
+      "count": 2
+    },
+    {
+      "date": "2026-04-25",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-04-26",
+      "weekday": 0,
+      "count": 3
+    },
+    {
+      "date": "2026-04-27",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-04-28",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-04-29",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-04-30",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-05-01",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-05-02",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-05-03",
+      "weekday": 0,
+      "count": 4
+    },
+    {
+      "date": "2026-05-04",
+      "weekday": 1,
+      "count": 12
+    },
+    {
+      "date": "2026-05-05",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-05-06",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-05-07",
+      "weekday": 4,
+      "count": 1
+    },
+    {
+      "date": "2026-05-08",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-05-09",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-05-10",
+      "weekday": 0,
+      "count": 2
+    },
+    {
+      "date": "2026-05-11",
+      "weekday": 1,
+      "count": 2
+    },
+    {
+      "date": "2026-05-12",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-05-13",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-05-14",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-05-15",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-05-16",
+      "weekday": 6,
+      "count": 3
+    },
+    {
+      "date": "2026-05-17",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-05-18",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-05-19",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-05-20",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-05-21",
+      "weekday": 4,
+      "count": 2
+    },
+    {
+      "date": "2026-05-22",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-05-23",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-05-24",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-05-25",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-05-26",
+      "weekday": 2,
+      "count": 6
+    },
+    {
+      "date": "2026-05-27",
+      "weekday": 3,
+      "count": 2
+    },
+    {
+      "date": "2026-05-28",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-05-29",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-05-30",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-05-31",
+      "weekday": 0,
+      "count": 4
+    },
+    {
+      "date": "2026-06-01",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-06-02",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-06-03",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-06-04",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-06-05",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-06-06",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-06-07",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-06-08",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-06-09",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-06-10",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-06-11",
+      "weekday": 4,
+      "count": 2
+    },
+    {
+      "date": "2026-06-12",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-06-13",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-06-14",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-06-15",
+      "weekday": 1,
+      "count": 4
+    },
+    {
+      "date": "2026-06-16",
+      "weekday": 2,
+      "count": 1
+    },
+    {
+      "date": "2026-06-17",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-06-18",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-06-19",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-06-20",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-06-21",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-06-22",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-06-23",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-06-24",
+      "weekday": 3,
+      "count": 7
+    },
+    {
+      "date": "2026-06-25",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-06-26",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-06-27",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-06-28",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-06-29",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-06-30",
+      "weekday": 2,
+      "count": 19
+    },
+    {
+      "date": "2026-07-01",
+      "weekday": 3,
+      "count": 3
+    },
+    {
+      "date": "2026-07-02",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-07-03",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-07-04",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-07-05",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-07-06",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-07-07",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-07-08",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-07-09",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-07-10",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-07-11",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-07-12",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-07-13",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-07-14",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-07-15",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-07-16",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-07-17",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-07-18",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-07-19",
+      "weekday": 0,
+      "count": 3
+    },
+    {
+      "date": "2026-07-20",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-07-21",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-07-22",
+      "weekday": 3,
+      "count": 4
+    },
+    {
+      "date": "2026-07-23",
+      "weekday": 4,
+      "count": 3
+    },
+    {
+      "date": "2026-07-24",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-07-25",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-07-26",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-07-27",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-07-28",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-07-29",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-07-30",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-07-31",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-08-01",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-08-02",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-08-03",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-08-04",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-08-05",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-08-06",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-08-07",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-08-08",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-08-09",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-08-10",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-08-11",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-08-12",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-08-13",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-08-14",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-08-15",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-08-16",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-08-17",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-08-18",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-08-19",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-08-20",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-08-21",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-08-22",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-08-23",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-08-24",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-08-25",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-08-26",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-08-27",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-08-28",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-08-29",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-08-30",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-08-31",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-09-01",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-09-02",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-09-03",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-09-04",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-09-05",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-09-06",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-09-07",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-09-08",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-09-09",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-09-10",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-09-11",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-09-12",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-09-13",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-09-14",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-09-15",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-09-16",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-09-17",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-09-18",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-09-19",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-09-20",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-09-21",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-09-22",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-09-23",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-09-24",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-09-25",
+      "weekday": 5,
+      "count": 2
+    },
+    {
+      "date": "2026-09-26",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-09-27",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-09-28",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-09-29",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-09-30",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-10-01",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-10-02",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-10-03",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-10-04",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-10-05",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-10-06",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-10-07",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-10-08",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-10-09",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-10-10",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-10-11",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-10-12",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-10-13",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-10-14",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-10-15",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-10-16",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-10-17",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-10-18",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-10-19",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-10-20",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-10-21",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-10-22",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-10-23",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-10-24",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-10-25",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-10-26",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-10-27",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-10-28",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-10-29",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-10-30",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-10-31",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-11-01",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-11-02",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-11-03",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-11-04",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-11-05",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-11-06",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-11-07",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-11-08",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-11-09",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-11-10",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-11-11",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-11-12",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-11-13",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-11-14",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-11-15",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-11-16",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-11-17",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-11-18",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-11-19",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-11-20",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-11-21",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-11-22",
+      "weekday": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-11-23",
+      "weekday": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-11-24",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-11-25",
+      "weekday": 3,
+      "count": 0
+    },
+    {
+      "date": "2026-11-26",
+      "weekday": 4,
+      "count": 0
+    },
+    {
+      "date": "2026-11-27",
+      "weekday": 5,
+      "count": 2
+    },
+    {
+      "date": "2026-11-28",
+      "weekday": 6,
+      "count": 31
+    },
+    {
+      "date": "2026-11-29",
+      "weekday": 0,
+      "count": 7
+    },
+    {
+      "date": "2026-11-30",
+      "weekday": 1,
+      "count": 8
+    },
+    {
+      "date": "2026-12-01",
+      "weekday": 2,
+      "count": 11
+    },
+    {
+      "date": "2026-12-02",
+      "weekday": 3,
+      "count": 1
+    },
+    {
+      "date": "2026-12-03",
+      "weekday": 4,
+      "count": 1
+    },
+    {
+      "date": "2026-12-04",
+      "weekday": 5,
+      "count": 0
+    },
+    {
+      "date": "2026-12-05",
+      "weekday": 6,
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": 0,
+      "count": 1
+    },
+    {
+      "date": "2026-12-07",
+      "weekday": 1,
+      "count": 16
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": 2,
+      "count": 0
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": 3,
+      "count": 32
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": 4,
+      "count": 1
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": 5,
+      "count": 146
+    },
+    {
+      "date": "2026-12-12",
+      "weekday": 6,
+      "count": 1
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": 0,
+      "count": 3
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": 1,
+      "count": 14
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": 2,
+      "count": 35
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": 3,
+      "count": 3
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-04-24",
+      "total": 2,
+      "repos": [
+        {
+          "name": "CODSOFT",
+          "url": "https://github.com/NANIPRABHAS1302/CODSOFT",
+          "commits": 2,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-04-26",
+      "total": 3,
+      "repos": [
+        {
+          "name": "campusconnect",
+          "url": "https://github.com/NANIPRABHAS1302/campusconnect",
+          "commits": 3,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-05-03",
+      "total": 4,
+      "repos": [
+        {
+          "name": "smart-election-guide",
+          "url": "https://github.com/NANIPRABHAS1302/smart-election-guide",
+          "commits": 4,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-05-04",
+      "total": 12,
+      "repos": [
+        {
+          "name": "voting-checker",
+          "url": "https://github.com/NANIPRABHAS1302/voting-checker",
+          "commits": 10,
+          "prs": 1,
+          "issues": 0
+        },
+        {
+          "name": "voting-checker-list",
+          "url": "https://github.com/NANIPRABHAS1302/voting-checker-list",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-05-07",
+      "total": 1,
+      "repos": [
+        {
+          "name": "TenderIQ-AI",
+          "url": "https://github.com/NANIPRABHAS1302/TenderIQ-AI",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-05-10",
+      "total": 2,
+      "repos": [
+        {
+          "name": "software-development-basic-projects",
+          "url": "https://github.com/NANIPRABHAS1302/software-development-basic-projects",
+          "commits": 2,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-05-11",
+      "total": 2,
+      "repos": [
+        {
+          "name": "Responsive-Personal-Portfolio-Website",
+          "url": "https://github.com/NANIPRABHAS1302/Responsive-Personal-Portfolio-Website",
+          "commits": 2,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-05-16",
+      "total": 3,
+      "repos": [
+        {
+          "name": "AgentFlow-AI",
+          "url": "https://github.com/NANIPRABHAS1302/AgentFlow-AI",
+          "commits": 3,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-05-21",
+      "total": 2,
+      "repos": [
+        {
+          "name": "FakeNewsAI",
+          "url": "https://github.com/NANIPRABHAS1302/FakeNewsAI",
+          "commits": 2,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-05-26",
+      "total": 6,
+      "repos": [
+        {
+          "name": "flowpilot-ai",
+          "url": "https://github.com/NANIPRABHAS1302/flowpilot-ai",
+          "commits": 6,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-05-27",
+      "total": 2,
+      "repos": [
+        {
+          "name": "IPL-Crunch-26",
+          "url": "https://github.com/NANIPRABHAS1302/IPL-Crunch-26",
+          "commits": 2,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-05-31",
+      "total": 4,
+      "repos": [
+        {
+          "name": "WebPulse-Intelligence",
+          "url": "https://github.com/NANIPRABHAS1302/WebPulse-Intelligence",
+          "commits": 4,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-06-11",
+      "total": 2,
+      "repos": [
+        {
+          "name": "MARL-Traffic-Signal-Control",
+          "url": "https://github.com/NANIPRABHAS1302/MARL-Traffic-Signal-Control",
+          "commits": 2,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-06-15",
+      "total": 4,
+      "repos": [
+        {
+          "name": "UrbanShield-AI",
+          "url": "https://github.com/NANIPRABHAS1302/UrbanShield-AI",
+          "commits": 4,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-06-16",
+      "total": 1,
+      "repos": [
+        {
+          "name": "UrbanShield-AI",
+          "url": "https://github.com/NANIPRABHAS1302/UrbanShield-AI",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-06-24",
+      "total": 7,
+      "repos": [
+        {
+          "name": "QueueCure-AI",
+          "url": "https://github.com/NANIPRABHAS1302/QueueCure-AI",
+          "commits": 7,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-06-30",
+      "total": 19,
+      "repos": [
+        {
+          "name": "Royal-Task-Manager",
+          "url": "https://github.com/NANIPRABHAS1302/Royal-Task-Manager",
+          "commits": 7,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "Major-Project",
+          "url": "https://github.com/NANIPRABHAS1302/Major-Project",
+          "commits": 5,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "TaskPilot-AI-AI-Powered-Smart-Project-Task-Planner",
+          "url": "https://github.com/NANIPRABHAS1302/TaskPilot-AI-AI-Powered-Smart-Project-Task-Planner",
+          "commits": 5,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "Royal-Cipher",
+          "url": "https://github.com/NANIPRABHAS1302/Royal-Cipher",
+          "commits": 2,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-07-01",
+      "total": 3,
+      "repos": [
+        {
+          "name": "TaskPilot-AI-AI-Powered-Smart-Project-Task-Planner",
+          "url": "https://github.com/NANIPRABHAS1302/TaskPilot-AI-AI-Powered-Smart-Project-Task-Planner",
+          "commits": 2,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "Major-Project",
+          "url": "https://github.com/NANIPRABHAS1302/Major-Project",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-07-19",
+      "total": 3,
+      "repos": [
+        {
+          "name": "Retail-Intelligence-Platform",
+          "url": "https://github.com/NANIPRABHAS1302/Retail-Intelligence-Platform",
+          "commits": 3,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-07-22",
+      "total": 4,
+      "repos": [
+        {
+          "name": "IndustrialGPT",
+          "url": "https://github.com/NANIPRABHAS1302/IndustrialGPT",
+          "commits": 2,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "IndustrialGPT-ET-AI-Hackathon",
+          "url": "https://github.com/NANIPRABHAS1302/IndustrialGPT-ET-AI-Hackathon",
+          "commits": 2,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-07-23",
+      "total": 3,
+      "repos": [
+        {
+          "name": "IndustrialGPT",
+          "url": "https://github.com/NANIPRABHAS1302/IndustrialGPT",
+          "commits": 3,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-09-25",
+      "total": 2,
+      "repos": [
+        {
+          "name": "ai-waste-classification-digital-twin",
+          "url": "https://github.com/NANIPRABHAS1302/ai-waste-classification-digital-twin",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "drunix-smart-escrow",
+          "url": "https://github.com/NANIPRABHAS1302/drunix-smart-escrow",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "total": 2,
+      "repos": [
+        {
+          "name": "superr-selector-s2",
+          "url": "https://github.com/NANIPRABHAS1302/superr-selector-s2",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "TraceRecover",
+          "url": "https://github.com/NANIPRABHAS1302/TraceRecover",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "total": 31,
+      "repos": [
+        {
+          "name": "NANIPRABHAS1302",
+          "url": "https://github.com/NANIPRABHAS1302/NANIPRABHAS1302",
+          "commits": 16,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "NANIPRABHAS1302.github.io",
+          "url": "https://github.com/NANIPRABHAS1302/NANIPRABHAS1302.github.io",
+          "commits": 11,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "GlucoTwin-AI",
+          "url": "https://github.com/NANIPRABHAS1302/GlucoTwin-AI",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "superr-selector-s2",
+          "url": "https://github.com/NANIPRABHAS1302/superr-selector-s2",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "TraceRecover",
+          "url": "https://github.com/NANIPRABHAS1302/TraceRecover",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "UrbanShield-AI",
+          "url": "https://github.com/NANIPRABHAS1302/UrbanShield-AI",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "total": 7,
+      "repos": [
+        {
+          "name": "NANIPRABHAS1302.github.io",
+          "url": "https://github.com/NANIPRABHAS1302/NANIPRABHAS1302.github.io",
+          "commits": 4,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "NANIPRABHAS1302",
+          "url": "https://github.com/NANIPRABHAS1302/NANIPRABHAS1302",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "superr-selector-s2",
+          "url": "https://github.com/NANIPRABHAS1302/superr-selector-s2",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "TraceRecover",
+          "url": "https://github.com/NANIPRABHAS1302/TraceRecover",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "total": 8,
+      "repos": [
+        {
+          "name": "NANIPRABHAS1302",
+          "url": "https://github.com/NANIPRABHAS1302/NANIPRABHAS1302",
+          "commits": 4,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "GlucoTwin-AI",
+          "url": "https://github.com/NANIPRABHAS1302/GlucoTwin-AI",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "superr-selector-s2",
+          "url": "https://github.com/NANIPRABHAS1302/superr-selector-s2",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "TraceRecover",
+          "url": "https://github.com/NANIPRABHAS1302/TraceRecover",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "UrbanShield-AI",
+          "url": "https://github.com/NANIPRABHAS1302/UrbanShield-AI",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "total": 11,
+      "repos": [
+        {
+          "name": "voting-checker",
+          "url": "https://github.com/NANIPRABHAS1302/voting-checker",
+          "commits": 11,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "total": 1,
+      "repos": [
+        {
+          "name": "AI-Workspace",
+          "url": "https://github.com/NANIPRABHAS1302/AI-Workspace",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "total": 1,
+      "repos": [
+        {
+          "name": "AI-Workspace",
+          "url": "https://github.com/NANIPRABHAS1302/AI-Workspace",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "total": 1,
+      "repos": [
+        {
+          "name": "mars-terrain-seg",
+          "url": "https://github.com/NANIPRABHAS1302/mars-terrain-seg",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "total": 16,
+      "repos": [
+        {
+          "name": "Formula-1_Pit_Strategist",
+          "url": "https://github.com/NANIPRABHAS1302/Formula-1_Pit_Strategist",
+          "commits": 9,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "UrbanShield-AI",
+          "url": "https://github.com/NANIPRABHAS1302/UrbanShield-AI",
+          "commits": 6,
+          "prs": 1,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "total": 32,
+      "repos": [
+        {
+          "name": "arena-fps-adaptive-rendering",
+          "url": "https://github.com/NANIPRABHAS1302/arena-fps-adaptive-rendering",
+          "commits": 20,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "NANIPRABHAS1302.github.io",
+          "url": "https://github.com/NANIPRABHAS1302/NANIPRABHAS1302.github.io",
+          "commits": 3,
+          "prs": 1,
+          "issues": 0
+        },
+        {
+          "name": "hybrid-browser-agent",
+          "url": "https://github.com/NANIPRABHAS1302/hybrid-browser-agent",
+          "commits": 2,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "Formula-1_Pit_Strategist",
+          "url": "https://github.com/NANIPRABHAS1302/Formula-1_Pit_Strategist",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "live-multimodal-coach",
+          "url": "https://github.com/NANIPRABHAS1302/live-multimodal-coach",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "mcp-dev-orchestrator",
+          "url": "https://github.com/NANIPRABHAS1302/mcp-dev-orchestrator",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "NANIPRABHAS1302",
+          "url": "https://github.com/NANIPRABHAS1302/NANIPRABHAS1302",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "rag-vs-ml-bench",
+          "url": "https://github.com/NANIPRABHAS1302/rag-vs-ml-bench",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "streamguard-mlops",
+          "url": "https://github.com/NANIPRABHAS1302/streamguard-mlops",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "total": 1,
+      "repos": [
+        {
+          "name": "arena-fps-adaptive-rendering",
+          "url": "https://github.com/NANIPRABHAS1302/arena-fps-adaptive-rendering",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "total": 146,
+      "repos": [
+        {
+          "name": "gh-grind",
+          "url": "https://github.com/NANIPRABHAS1302/gh-grind",
+          "commits": 97,
+          "prs": 48,
+          "issues": 0
+        },
+        {
+          "name": "NANIPRABHAS1302",
+          "url": "https://github.com/NANIPRABHAS1302/NANIPRABHAS1302",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "total": 1,
+      "repos": [
+        {
+          "name": "aegis-mcp",
+          "url": "https://github.com/NANIPRABHAS1302/aegis-mcp",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "total": 3,
+      "repos": [
+        {
+          "name": "agentheal",
+          "url": "https://github.com/NANIPRABHAS1302/agentheal",
+          "commits": 2,
+          "prs": 1,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "total": 14,
+      "repos": [
+        {
+          "name": "agentheal",
+          "url": "https://github.com/NANIPRABHAS1302/agentheal",
+          "commits": 7,
+          "prs": 7,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "total": 35,
+      "repos": [
+        {
+          "name": "agentheal",
+          "url": "https://github.com/NANIPRABHAS1302/agentheal",
+          "commits": 2,
+          "prs": 0,
+          "issues": 10
+        },
+        {
+          "name": "NANIPRABHAS1302",
+          "url": "https://github.com/NANIPRABHAS1302/NANIPRABHAS1302",
+          "commits": 7,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "gh-grind",
+          "url": "https://github.com/NANIPRABHAS1302/gh-grind",
+          "commits": 2,
+          "prs": 1,
+          "issues": 0
+        },
+        {
+          "name": "TraceRecover",
+          "url": "https://github.com/NANIPRABHAS1302/TraceRecover",
+          "commits": 3,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "NANIPRABHAS1302.github.io",
+          "url": "https://github.com/NANIPRABHAS1302/NANIPRABHAS1302.github.io",
+          "commits": 1,
+          "prs": 1,
+          "issues": 0
+        },
+        {
+          "name": "superr-selector-s2",
+          "url": "https://github.com/NANIPRABHAS1302/superr-selector-s2",
+          "commits": 2,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "UrbanShield-AI",
+          "url": "https://github.com/NANIPRABHAS1302/UrbanShield-AI",
+          "commits": 2,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "voting-checker",
+          "url": "https://github.com/NANIPRABHAS1302/voting-checker",
+          "commits": 2,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": ".github",
+          "url": "https://github.com/NANIPRABHAS1302/.github",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        },
+        {
+          "name": "rag-vs-ml-bench",
+          "url": "https://github.com/NANIPRABHAS1302/rag-vs-ml-bench",
+          "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "total": 3,
+      "repos": [
+        {
+          "name": "NANIPRABHAS1302",
+          "url": "https://github.com/NANIPRABHAS1302/NANIPRABHAS1302",
+          "commits": 3,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    }
+  ]
+}

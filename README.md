@@ -39,7 +39,9 @@
 ---
 
 <p align="center">
-  <img src="assets/contribution-city.svg" width="100%" alt="Isometric 3D Obsidian and Crimson GitHub contribution skyline for NANIPRABHAS1302 with total contributions, streaks, and IST timestamp" />
+  <a href="https://naniprabhas1302.github.io/skyline/" title="Click to open the Interactive 3D Contribution Skyline (hover dates, inspect daily public repos, filter by month and project)">
+    <img src="assets/contribution-city.svg" width="100%" alt="Isometric 3D Obsidian and Crimson GitHub contribution skyline for NANIPRABHAS1302 — click to open the interactive skyline explorer" />
+  </a>
 </p>
 
 ---
