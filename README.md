@@ -105,12 +105,6 @@
 
 ---
 
-<img src="assets/headers/metrics.svg" width="100%" alt="Live GitHub metrics section header" />
-
-<p align="center">
-  <img src="github-metrics.svg" width="100%" alt="NANIPRABHAS1302 live GitHub metrics dashboard with isometric contribution calendar, commit streaks, top languages, and repository activity summary" />
-</p>
-
 <table>
   <tr>
     <td style="border-left: 4px solid #E11D48; padding-left: 12px;">

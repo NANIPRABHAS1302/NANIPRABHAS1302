@@ -104,7 +104,7 @@ def build_hero_svg(data: dict[str, Any]) -> str:
     <text x="485" y="42" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#FB7185">NANI</text>
 
     <text x="0" y="72" class="m" font-size="12.5" font-weight="600" fill="#E11D48">B.Tech CSE (AI &amp; ML) · Self-Healing LLM Agents · MARL · Full-Stack Systems</text>
-    <text x="0" y="94" class="t" font-size="12" fill="#8B949E">AIR 2026 (Springer LNNS) Co-Author · SACSCJ 2026 Presenter · Building verifiable AI &amp; production web platforms</text>
+    <text x="0" y="94" class="t" font-size="12" fill="#8B949E">AIR 2026 (Springer LNNS) Co-Author · SACSCJ 2026 Presenter</text>
   </g>
 
   <!-- Right Live Telemetry Pill Stack -->
@@ -113,7 +113,7 @@ def build_hero_svg(data: dict[str, Any]) -> str:
     <text x="14" y="21" class="m" font-size="9.5" font-weight="700" fill="#8B949E" letter-spacing="1">LIVE GITHUB TELEMETRY</text>
     <line x1="14" y1="29" x2="208" y2="29" stroke="#21262D" stroke-width="1"/>
 
-    <text x="14" y="49" class="m" font-size="10.5" fill="#8B949E">365d Commits</text>
+    <text x="14" y="49" class="m" font-size="10.5" fill="#8B949E">365d Contributions</text>
     <text x="208" y="49" text-anchor="end" class="m" font-size="11.5" font-weight="700" fill="#F0F6FC">{total:,}</text>
 
     <text x="14" y="70" class="m" font-size="10.5" fill="#8B949E">Active Streak</text>

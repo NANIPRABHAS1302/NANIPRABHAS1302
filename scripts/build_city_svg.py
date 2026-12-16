@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
-"""Build assets/contribution-city.svg — Isometric 3D Obsidian & Crimson skyline.
+"""Build assets/contribution-city.svg — Isometric 3D Skyline + Live Telemetry Footer.
 
-Pure SVG + CSS animations only (zero <script>, zero external fonts, GitHub Camo safe).
-Standard width viewBox="0 0 900 410" and compact markup (<150 KB CI budget).
+Combines:
+  - 52-week 3D isometric contribution skyline (Obsidian & 5-tier Crimson palette)
+  - Top HUD overlay (Total Contributions, Current Streak, Longest Streak)
+  - Live Telemetry Footer: Top-6 Most Used Languages bar + 2-row legend + 4 dynamic
+    Activity / Velocity / Repositories / Impact cards.
+
+Pure SVG + CSS animations only (zero <script>, zero external fonts, <150 KB CI budget).
 """
 from __future__ import annotations
 
@@ -16,15 +21,25 @@ DATA_PATH = ROOT / "assets" / "contributions.json"
 OUT_PATH = ROOT / "assets" / "contribution-city.svg"
 
 WIDTH = 900
-HEIGHT = 410
+HEIGHT = 556
 
-# 5-tier Obsidian & Crimson intensity palette: (top, left, right, peak_rim)
+# 5-tier Obsidian and Crimson intensity palette: (top, left, right, peak_rim)
 TIERS: list[tuple[str, str, str, str | None]] = [
     ("#161B22", "#0D1117", "#11161E", None),       # Tier 0: 0 commits
     ("#4C0519", "#2B030E", "#3A0413", None),       # Tier 1: low
     ("#881337", "#520B21", "#6C0F2B", None),       # Tier 2: medium
     ("#BE123C", "#780B26", "#9A0E31", None),       # Tier 3: high
     ("#E11D48", "#8F102D", "#B81439", "#FB7185"),  # Tier 4: peak
+]
+
+# Harmonized dark-mode language palette: crimson, rose, amber, cyan, violet, slate
+LANG_PALETTE = [
+    "#E11D48",
+    "#FB7185",
+    "#F59E0B",
+    "#06B6D4",
+    "#8B5CF6",
+    "#64748B",
 ]
 
 
@@ -55,9 +70,93 @@ def compute_thresholds(days: list[dict[str, Any]]) -> tuple[int, int, int]:
 def prism_height(count: int, max_count: int) -> float:
     if count <= 0:
         return 4.0
-    # Smooth power curve so moderate days have clear skyline steps and peaks stay inside frame
     norm = (count / max(max_count, 1)) ** 0.52
     return round(10.0 + norm * 86.0, 1)
+
+
+def build_language_footer(top_languages: list[dict[str, Any]]) -> str:
+    """Render full-width segmented language bar and clean 2-row legend."""
+    langs = top_languages[:6]
+    if not langs:
+        return ""
+
+    bar_x = 24.0
+    bar_y = 434.0
+    bar_w = 852.0
+    bar_h = 10.0
+
+    pct_sum = sum(float(item.get("percent", 0.0)) for item in langs) or 100.0
+    segments: list[str] = []
+    cx = bar_x
+    for idx, item in enumerate(langs):
+        color = LANG_PALETTE[idx % len(LANG_PALETTE)]
+        if idx == len(langs) - 1:
+            seg_w = max(0.0, (bar_x + bar_w) - cx)
+        else:
+            seg_w = bar_w * (float(item.get("percent", 0.0)) / pct_sum)
+        segments.append(
+            f'<rect x="{cx:.1f}" y="{bar_y:.1f}" width="{seg_w:.1f}" height="{bar_h:.1f}" fill="{color}"/>'
+        )
+        cx += seg_w
+
+    # 2-row legend (3 columns per row)
+    legend_items: list[str] = []
+    col_xs = [24.0, 314.0, 604.0]
+    for idx, item in enumerate(langs):
+        row = idx // 3
+        col = idx % 3
+        lx = col_xs[col]
+        ly = 459.0 + row * 17.0
+        color = LANG_PALETTE[idx % len(LANG_PALETTE)]
+        name = escape(str(item.get("name", "Unknown")))
+        pct = float(item.get("percent", 0.0))
+        legend_items.append(
+            f'<circle cx="{lx + 4.5:.1f}" cy="{ly - 3.5:.1f}" r="3.6" fill="{color}"/>'
+            f'<text x="{lx + 14.0:.1f}" y="{ly:.1f}" class="m" font-size="10.2" font-weight="600" fill="#F0F6FC">{name}</text>'
+            f'<text x="{lx + 258.0:.1f}" y="{ly:.1f}" text-anchor="end" class="m" font-size="10.2" fill="#8B949E">{pct:.1f}%</text>'
+        )
+
+    return (
+        f'<text x="24" y="424" class="m" font-size="9.5" font-weight="700" fill="#8B949E" letter-spacing="1.0">MOST USED LANGUAGES · OWNED NON-FORK REPOSITORIES</text>'
+        f'<rect x="{bar_x:.1f}" y="{bar_y:.1f}" width="{bar_w:.1f}" height="{bar_h:.1f}" rx="5" fill="#161B22"/>'
+        f'<g clip-path="url(#langBarClip)">{"".join(segments)}</g>'
+        f'<rect x="{bar_x:.1f}" y="{bar_y:.1f}" width="{bar_w:.1f}" height="{bar_h:.1f}" rx="5" fill="none" stroke="#21262D" stroke-width="0.8"/>'
+        f'{"".join(legend_items)}'
+    )
+
+
+def build_telemetry_cards(data: dict[str, Any]) -> str:
+    """Render 4 compact dark telemetry cards (Activity, Velocity, Repositories, Impact)."""
+    commits = int(data.get("total_commit_contributions", data.get("total_contributions", 0)))
+    prs = int(data.get("total_pr_contributions", 0))
+    issues = int(data.get("total_issue_contributions", 0))
+    peak_day = int((data.get("best_day") or {}).get("contributionCount", 0))
+    avg_day = float(data.get("avg_per_day", round(int(data.get("total_contributions", 0)) / 365.0, 2)))
+    public_repos = int(data.get("public_repos", 0))
+    releases = int(data.get("total_releases", 0))
+    stars = int(data.get("total_stars", 0))
+    forks = int(data.get("total_forks", 0))
+
+    cards = [
+        ("ACTIVITY (365D)", f"{commits:,} Commits · {prs} PRs · {issues} Issues", "#E11D48"),
+        ("VELOCITY", f"Peak {peak_day}/day · Avg {avg_day:.2f}/day", "#FB7185"),
+        ("REPOSITORIES", f"{public_repos} Public · {releases} Releases", "#F59E0B"),
+        ("IMPACT", f"{stars} Stars · {forks} Forks", "#06B6D4"),
+    ]
+
+    card_w = 205.5
+    gap = 10.0
+    y = 492.0
+    out: list[str] = []
+    for idx, (label, value, accent) in enumerate(cards):
+        x = 24.0 + idx * (card_w + gap)
+        out.append(
+            f'<rect x="{x:.1f}" y="{y:.1f}" width="{card_w:.1f}" height="48" rx="8" fill="url(#hudCard)" stroke="#21262D" stroke-width="1"/>'
+            f'<rect x="{x:.1f}" y="{y:.1f}" width="3.5" height="48" rx="1.75" fill="{accent}"/>'
+            f'<text x="{x + 12.0:.1f}" y="{y + 18.0:.1f}" class="m" font-size="8.8" font-weight="700" fill="#8B949E" letter-spacing="0.8">{escape(label)}</text>'
+            f'<text x="{x + 12.0:.1f}" y="{y + 36.5:.1f}" class="m" font-size="10.3" font-weight="700" fill="#F0F6FC">{escape(value)}</text>'
+        )
+    return "".join(out)
 
 
 def build_svg(data: dict[str, Any]) -> str:
@@ -67,7 +166,6 @@ def build_svg(data: dict[str, Any]) -> str:
     max_count = max((int(d["contributionCount"]) for d in days), default=1)
     thresholds = compute_thresholds(days)
 
-    # Isometric grid projection tuned to center cleanly inside 900x410
     step_wx = 12.2
     step_wy = 3.25
     step_dx = 11.4
@@ -79,7 +177,6 @@ def build_svg(data: dict[str, Any]) -> str:
     origin_y = 148.0
 
     prisms: list[str] = []
-    # Painter's order: back to front (increasing week, then increasing weekday)
     for w_idx, week in enumerate(weeks):
         for day in sorted(week, key=lambda item: int(item["weekday"])):
             d_idx = int(day["weekday"])
@@ -90,13 +187,11 @@ def build_svg(data: dict[str, Any]) -> str:
             cx = origin_x + w_idx * step_wx - d_idx * step_dx
             cy = origin_y + w_idx * step_wy + d_idx * step_dy
 
-            # Top diamond vertices (shifted up by h)
             tx, ty = cx, cy - h - half_h
             rx, ry = cx + half_w, cy - h
             bx, by = cx, cy - h + half_h
             lx, ly = cx - half_w, cy - h
 
-            # Bottom front vertices
             brx, bry = rx, cy
             bbx, bby = bx, cy + half_h
             blx, bly = lx, cy
@@ -119,12 +214,10 @@ def build_svg(data: dict[str, Any]) -> str:
     total = int(data.get("total_contributions", 0))
     streak = int(data.get("current_streak", 0))
     longest = int(data.get("longest_streak", 0))
-    best_day = data.get("best_day", {})
-    best_cnt = int(best_day.get("contributionCount", 0))
+    best_cnt = int((data.get("best_day") or {}).get("contributionCount", 0))
     updated = escape(str(data.get("updated_at_ist", "Live IST")))
     user = escape(str(data.get("username", "NANIPRABHAS1302")))
 
-    # Base diamond platform under the skyline
     p_top_x, p_top_y = origin_x, origin_y - 10
     p_right_x = origin_x + (num_weeks - 1) * step_wx + 14
     p_right_y = origin_y + (num_weeks - 1) * step_wy + 2
@@ -138,13 +231,16 @@ def build_svg(data: dict[str, Any]) -> str:
     )
 
     legend_swatches = "".join(
-        f'<rect x="{162 + i * 16}" y="381" width="11" height="11" rx="2.5" fill="{TIERS[i][0]}" '
+        f'<rect x="{162 + i * 16}" y="378" width="11" height="11" rx="2.5" fill="{TIERS[i][0]}" '
         f'stroke="{TIERS[i][3] or "#21262D"}" stroke-width="0.7"/>'
         for i in range(5)
     )
 
+    lang_footer = build_language_footer(data.get("top_languages") or [])
+    telemetry_cards = build_telemetry_cards(data)
+
     return f"""<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{HEIGHT}" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" aria-label="Isometric 3D GitHub contribution skyline for {user}: {total} contributions, {streak}-day current streak, {longest}-day longest streak">
+<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{HEIGHT}" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" aria-label="Isometric 3D GitHub contribution skyline and live telemetry for {user}: {total} contributions, {streak}-day current streak, {longest}-day longest streak">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0B0D12"/>
@@ -155,7 +251,7 @@ def build_svg(data: dict[str, Any]) -> str:
       <stop offset="0%" stop-color="#161B22"/>
       <stop offset="100%" stop-color="#0D1117"/>
     </linearGradient>
-    <radialGradient id="crimsonGlow" cx="55%" cy="52%" r="48%">
+    <radialGradient id="crimsonGlow" cx="55%" cy="42%" r="46%">
       <stop offset="0%" stop-color="#E11D48" stop-opacity="0.16"/>
       <stop offset="55%" stop-color="#881337" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#0B0D12" stop-opacity="0"/>
@@ -165,6 +261,9 @@ def build_svg(data: dict[str, Any]) -> str:
       <stop offset="50%" stop-color="#FB7185"/>
       <stop offset="100%" stop-color="#881337"/>
     </linearGradient>
+    <clipPath id="langBarClip">
+      <rect x="24" y="434" width="852" height="10" rx="5"/>
+    </clipPath>
   </defs>
   <style>
     .t {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }}
@@ -187,7 +286,7 @@ def build_svg(data: dict[str, Any]) -> str:
   <!-- Obsidian Frame -->
   <rect x="0.5" y="0.5" width="{WIDTH - 1}" height="{HEIGHT - 1}" rx="14" fill="url(#bg)" stroke="#21262D" stroke-width="1"/>
   <rect x="1" y="1" width="{WIDTH - 2}" height="3" rx="1.5" fill="url(#accentBar)"/>
-  <ellipse cx="470" cy="245" rx="370" ry="135" fill="url(#crimsonGlow)"/>
+  <ellipse cx="470" cy="240" rx="370" ry="135" fill="url(#crimsonGlow)"/>
 
   <!-- Top HUD Header -->
   <circle cx="28" cy="31" r="4.5" fill="#E11D48" class="dot"/>
@@ -215,12 +314,21 @@ def build_svg(data: dict[str, Any]) -> str:
     {"".join(prisms)}
   </g>
 
-  <!-- Footer HUD Bar -->
-  <line x1="20" y1="368" x2="880" y2="368" stroke="#21262D" stroke-width="1"/>
-  <text x="24" y="391" class="m" font-size="10" fill="#8B949E">INTENSITY SCALE · Less</text>
+  <!-- Intensity Legend Row -->
+  <line x1="20" y1="366" x2="880" y2="366" stroke="#21262D" stroke-width="1"/>
+  <text x="24" y="388" class="m" font-size="10" fill="#8B949E">INTENSITY SCALE · Less</text>
   {legend_swatches}
-  <text x="248" y="391" class="m" font-size="10" fill="#FB7185">Peak</text>
-  <text x="876" y="391" text-anchor="end" class="m" font-size="10" fill="#8B949E">Updated {updated}</text>
+  <text x="248" y="388" class="m" font-size="10" fill="#FB7185">Peak</text>
+  <text x="876" y="388" text-anchor="end" class="m" font-size="10" fill="#8B949E">Updated {updated}</text>
+
+  <!-- Live Telemetry Footer Divider -->
+  <line x1="20" y1="404" x2="880" y2="404" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Live Languages and Activity Telemetry -->
+  <g id="live-telemetry-footer">
+    {lang_footer}
+    {telemetry_cards}
+  </g>
 </svg>
 """
 

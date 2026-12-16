@@ -1,8 +1,9 @@
-"""Validation tests for generated Alive Obsidian & Crimson profile SVGs."""
+"""Validation tests for generated Alive Obsidian & Crimson profile SVGs and telemetry."""
 from __future__ import annotations
 
 import json
 import re
+import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -10,6 +11,11 @@ import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
+SCRIPTS = ROOT / "scripts"
+if str(SCRIPTS) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS))
+
+import fetch_contributions  # noqa: E402
 
 GENERATED_SVGS = [
     ASSETS / "contribution-city.svg",
@@ -29,18 +35,40 @@ def test_svg_parses_cleanly_and_is_camo_safe(svg_path: Path) -> None:
     assert byte_len > 1000, f"SVG unexpectedly small ({byte_len} bytes): {svg_path.name}"
     assert byte_len <= MAX_SVG_BYTES, f"SVG exceeds 150 KB CI budget ({byte_len} bytes): {svg_path.name}"
 
-    # Must parse strictly as valid XML
     root = ET.fromstring(raw)
     assert root.tag.endswith("svg"), f"Root tag is not <svg>: {root.tag}"
 
-    # Standard 900-wide viewBox
     view_box = root.attrib.get("viewBox", "")
     assert re.fullmatch(r"0 0 900 \d+", view_box), f"Unexpected viewBox '{view_box}' in {svg_path.name}"
 
-    # Zero <script> tags and zero external font imports (GitHub Camo compatibility)
     assert not re.search(r"<script\b", raw, re.IGNORECASE), f"Forbidden <script> tag in {svg_path.name}"
     assert "@import" not in raw, f"External CSS @import found in {svg_path.name}"
     assert "fonts.googleapis.com" not in raw, f"External Google Fonts URL found in {svg_path.name}"
+
+
+def test_city_svg_includes_live_telemetry_footer() -> None:
+    raw = (ASSETS / "contribution-city.svg").read_text(encoding="utf-8")
+    for marker in (
+        "MOST USED LANGUAGES",
+        "ACTIVITY (365D)",
+        "VELOCITY",
+        "REPOSITORIES",
+        "IMPACT",
+        "Commits",
+        "PRs",
+        "Issues",
+        "Releases",
+        "Stars",
+        "Forks",
+    ):
+        assert marker in raw, f"Missing '{marker}' in contribution-city.svg"
+
+
+def test_hero_panel_copy_fixes() -> None:
+    raw = (ASSETS / "hero-panel.svg").read_text(encoding="utf-8")
+    assert "AIR 2026 (Springer LNNS) Co-Author · SACSCJ 2026 Presenter</text>" in raw
+    assert "365d Contributions" in raw
+    assert "365d Commits" not in raw
 
 
 def test_fishtank_has_smil_motion_and_rotate_auto() -> None:
@@ -72,15 +100,33 @@ def test_contributions_json_schema() -> None:
     data = json.loads(data_path.read_text(encoding="utf-8"))
     for key in (
         "username",
+        "source",
         "updated_at_ist",
         "total_contributions",
+        "total_commit_contributions",
+        "total_pr_contributions",
+        "total_issue_contributions",
+        "contributed_repos",
+        "avg_per_day",
         "current_streak",
         "longest_streak",
         "public_repos",
         "total_stars",
+        "total_forks",
+        "total_releases",
+        "top_languages",
         "weeks",
         "days",
     ):
         assert key in data, f"Missing key '{key}' in contributions.json"
     assert len(data["weeks"]) >= 50
     assert len(data["days"]) >= 350
+    assert 1 <= len(data["top_languages"]) <= 6
+
+
+def test_ci_mode_exits_nonzero_when_token_missing(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    monkeypatch.setattr(fetch_contributions, "resolve_token", lambda: None)
+    with pytest.raises(SystemExit) as exc_info:
+        fetch_contributions.main()
+    assert exc_info.value.code == 1

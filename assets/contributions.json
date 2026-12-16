@@ -1,9 +1,14 @@
 {
   "username": "NANIPRABHAS1302",
   "source": "github_graphql",
-  "updated_at_ist": "16 Dec 2026, 11:17 IST",
-  "updated_at_iso": "2026-12-16T11:17:39+05:30",
+  "updated_at_ist": "16 Dec 2026, 11:36 IST",
+  "updated_at_iso": "2026-12-16T11:36:37+05:30",
   "total_contributions": 451,
+  "total_commit_contributions": 329,
+  "total_pr_contributions": 61,
+  "total_issue_contributions": 10,
+  "contributed_repos": 43,
+  "avg_per_day": 1.24,
   "current_streak": 8,
   "longest_streak": 8,
   "best_day": {
@@ -11,7 +16,42 @@
     "contributionCount": 147
   },
   "public_repos": 51,
-  "total_stars": 39,
+  "non_fork_repos": 47,
+  "total_stars": 35,
+  "total_forks": 2,
+  "total_releases": 15,
+  "top_languages": [
+    {
+      "name": "Python",
+      "bytes": 5848921,
+      "percent": 55.9
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 1660918,
+      "percent": 15.9
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 1390000,
+      "percent": 13.3
+    },
+    {
+      "name": "HTML",
+      "bytes": 616495,
+      "percent": 5.9
+    },
+    {
+      "name": "GDScript",
+      "bytes": 480321,
+      "percent": 4.6
+    },
+    {
+      "name": "CSS",
+      "bytes": 388822,
+      "percent": 3.7
+    }
+  ],
   "weeks": [
     [
       {
@@ -898,14 +938,14 @@
       {
         "date": "2026-05-30",
         "weekday": 6,
-        "contributionCount": 1
+        "contributionCount": 0
       }
     ],
     [
       {
         "date": "2026-05-31",
         "weekday": 0,
-        "contributionCount": 4
+        "contributionCount": 5
       },
       {
         "date": "2026-06-01",
@@ -2799,12 +2839,12 @@
     {
       "date": "2026-05-30",
       "weekday": 6,
-      "contributionCount": 1
+      "contributionCount": 0
     },
     {
       "date": "2026-05-31",
       "weekday": 0,
-      "contributionCount": 4
+      "contributionCount": 5
     },
     {
       "date": "2026-06-01",
