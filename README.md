@@ -105,44 +105,12 @@
 
 ---
 
-<table>
-  <tr>
-    <td style="border-left: 4px solid #E11D48; padding-left: 12px;">
-      <strong>VERIFIED GITHUB ACHIEVEMENTS &amp; RESEARCH CREDENTIALS</strong><br />
-      <sub>LIVE MILESTONE SYNC VIA GITHUB ACTIONS</sub>
-    </td>
-  </tr>
-</table>
+### Research Credentials
 
 <p align="left">
-  <a href="https://github.com/NANIPRABHAS1302?tab=achievements">
-    <img src="./assets/achievements/pull-shark.png" width="64" alt="Pull Shark GitHub achievement" />
-  </a>
-  <a href="https://github.com/NANIPRABHAS1302?tab=achievements">
-    <img src="./assets/achievements/yolo.png" width="64" alt="YOLO GitHub achievement" />
-  </a>
-  <a href="https://github.com/NANIPRABHAS1302?tab=achievements">
-    <img src="./assets/achievements/quickdraw.png" width="64" alt="Quickdraw GitHub achievement" />
-  </a>
+  <a href="https://naniprabhas1302.github.io/research/air-2026-marl-traffic-control/"><img src="https://img.shields.io/badge/SPRINGER_LNNS-AIR_2026_CO--AUTHOR-0D1117?style=for-the-badge&amp;logo=springer&amp;logoColor=E11D48" alt="Springer LNNS AIR 2026 Co-Author" /></a>&nbsp;
+  <a href="https://naniprabhas1302.github.io/research/sacscj-2026-waste-classification/"><img src="https://img.shields.io/badge/SACSCJ_2026-CONFERENCE_PRESENTER-E11D48?style=for-the-badge&amp;logo=academia&amp;logoColor=white" alt="SACSCJ 2026 Conference Presenter" /></a>
 </p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/PULL_SHARK-X2_BUILDER-E11D48?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Pull Shark Badge" />
-  <img src="https://img.shields.io/badge/YOLO-SHIPPED_DIRECT-0D1117?style=for-the-badge&amp;logo=git&amp;logoColor=E11D48" alt="YOLO Badge" />
-  <img src="https://img.shields.io/badge/QUICKDRAW-FAST_TRIAGE-E11D48?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="Quickdraw Badge" />
-  <img src="https://img.shields.io/badge/SPRINGER_LNNS-AIR_2026_CO--AUTHOR-0D1117?style=for-the-badge&amp;logo=springer&amp;logoColor=E11D48" alt="Springer AIR 2026 Co-Author" />
-  <img src="https://img.shields.io/badge/SACSCJ_2026-CONFERENCE_PRESENTER-E11D48?style=for-the-badge&amp;logo=academia&amp;logoColor=white" alt="SACSCJ 2026 Presenter" />
-</p>
-
-<!-- TARGET-MILESTONES:START -->
-<p align="left">
-  <sub><strong>TARGET MILESTONES</strong> · LIVE UNLOCK PROGRESS (REMAINING OBTAINABLE GITHUB ACHIEVEMENTS)</sub><br />
-  <img src="https://img.shields.io/badge/Pair_Extraordinaire-1%2F1_Pending_Sync-991b1b?style=flat-square&labelColor=18181b&logo=git&logoColor=dc2626" alt="Target Milestone: Pair Extraordinaire (1/1 Co-Authored PR Pending GitHub Sync)" />
-  <img src="https://img.shields.io/badge/Galaxy_Brain-0%2F2_Answers-7f1d1d?style=flat-square&labelColor=18181b&logo=github&logoColor=dc2626" alt="Target Milestone: Galaxy Brain (0/2 Accepted Discussion Answers)" />
-  <img src="https://img.shields.io/badge/Starstruck-1%2F16_Repo_Stars-991b1b?style=flat-square&labelColor=18181b&logo=github&logoColor=dc2626" alt="Target Milestone: Starstruck (1/16 Stars on Top Repository)" />
-  <img src="https://img.shields.io/badge/Public_Sponsor-0%2F1_Sponsor-7f1d1d?style=flat-square&labelColor=18181b&logo=githubsponsors&logoColor=dc2626" alt="Target Milestone: Public Sponsor (0/1 Active Sponsorship)" />
-</p>
-<!-- TARGET-MILESTONES:END -->
 
 ---
 
