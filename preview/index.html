@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NANIPRABHAS1302 — Alive Obsidian &amp; Crimson Profile Preview</title>
+  <style>
+    :root {
+      --canvas: #0B0D12;
+      --surface: #0D1117;
+      --elevated: #161B22;
+      --border: #21262D;
+      --crimson: #E11D48;
+      --glow: #FB7185;
+      --text: #F0F6FC;
+      --muted: #8B949E;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background: var(--canvas);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+    }
+    .preview-banner {
+      max-width: 920px;
+      margin: 0 auto 16px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--elevated);
+      border: 1px solid rgba(225, 29, 72, 0.45);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .preview-banner strong { color: var(--glow); }
+    .readme-shell {
+      max-width: 920px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 24px;
+    }
+    .panel {
+      margin: 16px 0;
+      text-align: center;
+    }
+    .panel img, .panel object {
+      display: block;
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+      height: auto;
+      border-radius: 10px;
+    }
+    .contact-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 14px 0 20px;
+    }
+    .contact-row img { height: 36px; width: auto; }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 22px 0;
+    }
+    h3.sec-title {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      color: var(--glow);
+      margin: 0 0 12px;
+    }
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 14px 0;
+    }
+    .project-card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: linear-gradient(180deg, #161B22 0%, #0D1117 100%);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .project-card:hover {
+      border-color: var(--crimson);
+      transform: translateY(-2px);
+    }
+    .project-card h4 {
+      margin: 0 0 4px;
+      font-size: 15px;
+      color: var(--text);
+    }
+    .project-card .metric {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      color: var(--glow);
+      margin-bottom: 6px;
+    }
+    .project-card p {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .research-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13.5px;
+      color: #C9D1D9;
+    }
+    .research-list li { margin-bottom: 8px; }
+    .research-list a { color: var(--glow); text-decoration: none; }
+    .research-list a:hover { text-decoration: underline; }
+    @media (max-width: 720px) {
+      .project-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-banner">
+    <span><strong>LOCAL PREVIEW</strong> · GitHub README Container (920px · #0D1117)</span>
+    <span>Pure SVG + CSS/SMIL (Zero JS) · Fish Loop: 28s</span>
+  </div>
+
+  <main class="readme-shell">
+    <!-- 1. Hero Banner + Alive Hero Panel -->
+    <div class="panel">
+      <img src="../assets/banner.jpg" alt="Sukuna Obsidian and Crimson Banner" />
+    </div>
+    <div class="panel">
+      <img src="../assets/hero-panel.svg" alt="Alive Obsidian and Crimson Hero Panel" />
+    </div>
+
+    <div class="contact-row">
+      <a href="https://naniprabhas1302.github.io/" target="_blank" rel="noopener"><img src="../assets/badges/link-portfolio.svg" alt="Portfolio" /></a>
+      <a href="https://www.linkedin.com/in/lakshmi-narasimha-reddy-104972282/" target="_blank" rel="noopener"><img src="../assets/badges/link-linkedin.svg" alt="LinkedIn" /></a>
+      <a href="https://orcid.org/0009-0001-6721-2855" target="_blank" rel="noopener"><img src="../assets/badges/link-orcid.svg" alt="ORCID" /></a>
+      <a href="mailto:naniprabhas1302@gmail.com"><img src="../assets/badges/link-email.svg" alt="Email" /></a>
+    </div>
+
+    <hr />
+
+    <!-- 2. Existing Live IST Time & Bengaluru Weather Widget -->
+    <h3 class="sec-title">Live Presence · Bengaluru IST &amp; Weather</h3>
+    <div class="panel">
+      <img src="https://naniprabhas1302.vercel.app/api/where-i-am?theme=dark" alt="Live IST time and Bengaluru weather widget" />
+    </div>
+
+    <hr />
+
+    <!-- 3. Research & Publications -->
+    <h3 class="sec-title">Research &amp; Publications</h3>
+    <ul class="research-list">
+      <li><strong>AIR 2026 · Springer LNNS</strong> (Accepted 15 Apr 2026 · Co-author · DOI pending Springer publication) — <em>Multi-Agent Reinforcement Learning-Based Resilient Self-Healing Control for Dynamic Traffic Signal Networks</em> (4.25% SUMO queue reduction across 3 runs). <a href="https://naniprabhas1302.github.io/research/air-2026-marl-traffic-control/" target="_blank" rel="noopener">Publication Page</a> · <a href="https://orcid.org/0009-0001-6721-2855" target="_blank" rel="noopener">ORCID</a></li>
+      <li><strong>SACSCJ 2026</strong> (Presented 2026 · Presenter) — <em>Explainable CNN-Based Automated Waste Classification Benchmarking on TrashNet</em> (2,527 TrashNet images, Grad-CAM attribution). <a href="https://naniprabhas1302.github.io/research/sacscj-2026-waste-classification/" target="_blank" rel="noopener">Publication Page</a></li>
+    </ul>
+
+    <hr />
+
+    <!-- 4. Isometric 3D Contribution City -->
+    <h3 class="sec-title">3D Contribution Skyline (assets/contribution-city.svg)</h3>
+    <div class="panel">
+      <img src="../assets/contribution-city.svg" alt="Isometric 3D Contribution Skyline" />
+    </div>
+
+    <hr />
+
+    <!-- 5. 2x3 Featured Project Cards -->
+    <h3 class="sec-title">Featured Engineering Systems (2×3 Grid)</h3>
+    <div class="project-grid">
+      <a class="project-card" href="https://github.com/NANIPRABHAS1302/TraceRecover" target="_blank" rel="noopener">
+        <h4>TraceRecover · v1.0.0</h4>
+        <div class="metric">100% / 89% / 79% Pass · 0.0% Hallucination · 217 CI Tests</div>
+        <p>5-layer evidence-grounded self-healing LLM agent framework with NLI verification, 4-bit QLoRA Qwen2.5-7B policy, and McNemar p = 1.03e-25.</p>
+      </a>
+      <a class="project-card" href="https://github.com/NANIPRABHAS1302/UrbanShield-AI" target="_blank" rel="noopener">
+        <h4>UrbanShield-AI · v1.0.0</h4>
+        <div class="metric">1,397 H3 Res-8 Cells · 33 APIs · 37/37 CI Tests</div>
+        <p>All-India environmental safety risk index &amp; 5-profile probabilistic P50/P90 NetworkX safe routing across 4 cities with Guardian Circle TTL.</p>
+      </a>
+      <a class="project-card" href="https://github.com/NANIPRABHAS1302/agentheal" target="_blank" rel="noopener">
+        <h4>agentheal · v1.0.0</h4>
+        <div class="metric">90.91% Pass (+81.8 pp) · 90.0% Recovery · 95.4% Cov</div>
+        <p>100% offline self-healing middleware (@heal) with 6 deterministic detectors, 5 recovery policies, OTLP tracing, and React/Vite heatmap UI.</p>
+      </a>
+      <a class="project-card" href="https://github.com/NANIPRABHAS1302/superr-selector-s2" target="_blank" rel="noopener">
+        <h4>superr-selector-s2 · v1.0.0</h4>
+        <div class="metric">193,988 Deliveries · 819 Matches · 115 Audits</div>
+        <p>Hierarchical Empirical Bayes cricket pressure reliability &amp; IPL 2027 auction valuation engine with a 7-page Streamlit War Room.</p>
+      </a>
+      <a class="project-card" href="https://github.com/NANIPRABHAS1302/voting-checker" target="_blank" rel="noopener">
+        <h4>voting-checker · v1.0.0</h4>
+        <div class="metric">6 Indian Languages · Live Vercel · 6/6 node:test</div>
+        <p>Multilingual Indian voter eligibility checker, Web Speech API voice input, Leaflet map, and zero-downtime ECI assistant fallback.</p>
+      </a>
+      <a class="project-card" href="https://github.com/NANIPRABHAS1302/rag-vs-ml-bench" target="_blank" rel="noopener">
+        <h4>rag-vs-ml-bench · v1.0.0</h4>
+        <div class="metric">96.7% ML vs 90.0% RAG · 2.1x p50 · 431x Lower $/1k</div>
+        <p>Controlled LightGBM vs. ChromaDB Vector RAG evaluation harness (360 runbooks / 60 eval queries, 100% faithfulness, 24 tests).</p>
+      </a>
+    </div>
+
+    <hr />
+
+    <!-- 6. Animated Contribution Aquarium -->
+    <h3 class="sec-title">Contribution Aquarium (assets/contribution-fishtank.svg)</h3>
+    <div class="panel">
+      <img src="../assets/contribution-fishtank.svg" alt="Animated Contribution Aquarium with Crimson-Silver Fish" />
+    </div>
+
+    <hr />
+
+    <!-- 7. Grouped Tech Stack Panel -->
+    <h3 class="sec-title">Technical Stack Matrix (assets/stack-panel.svg)</h3>
+    <div class="panel">
+      <img src="../assets/stack-panel.svg" alt="Grouped Technical Stack Matrix" />
+    </div>
+
+    <hr />
+
+    <!-- 8. Existing GitHub Metrics Dashboard -->
+    <h3 class="sec-title">Live GitHub Metrics (github-metrics.svg)</h3>
+    <div class="panel">
+      <img src="../github-metrics.svg" alt="Live GitHub Metrics Dashboard" />
+    </div>
+  </main>
+</body>
+</html>

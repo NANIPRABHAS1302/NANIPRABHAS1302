@@ -1,0 +1,47 @@
+name: Refresh Alive Obsidian & Crimson Profile
+
+on:
+  schedule:
+    # Daily at 00:30 UTC (06:00 AM IST)
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-commits
+  cancel-in-progress: false
+
+jobs:
+  refresh-alive-assets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install lightweight dependencies
+        run: python -m pip install --upgrade pip && pip install requests
+
+      - name: Refresh contribution data and regenerate Obsidian & Crimson SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/refresh_all.py
+
+      - name: Commit and push updated profile SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contributions.json assets/contribution-city.svg assets/contribution-fishtank.svg assets/hero-panel.svg assets/stack-panel.svg
+          if git diff --cached --quiet; then
+            echo "No asset changes detected."
+          else
+            git commit -m "chore(profile): refresh alive obsidian-crimson SVGs [skip ci]"
+            git pull --rebase origin main
+            git push origin main
+          fi
