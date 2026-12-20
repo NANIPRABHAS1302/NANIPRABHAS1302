@@ -1,95 +1,58 @@
 {
   "username": "NANIPRABHAS1302",
   "source": "github_graphql",
-  "updated_at_ist": "19 Dec 2026, 11:01 IST",
-  "updated_at_iso": "2026-12-19T11:01:06+05:30",
-  "total_contributions": 460,
-  "total_commit_contributions": 335,
+  "updated_at_ist": "20 Dec 2026, 10:56 IST",
+  "updated_at_iso": "2026-12-20T10:56:19+05:30",
+  "total_contributions": 464,
+  "total_commit_contributions": 337,
   "total_pr_contributions": 62,
   "total_issue_contributions": 10,
-  "contributed_repos": 45,
-  "avg_per_day": 1.26,
-  "current_streak": 10,
-  "longest_streak": 10,
+  "contributed_repos": 47,
+  "avg_per_day": 1.27,
+  "current_streak": 12,
+  "longest_streak": 12,
   "best_day": {
     "date": "2026-12-11",
     "contributionCount": 147
   },
-  "public_repos": 53,
-  "non_fork_repos": 49,
+  "public_repos": 55,
+  "non_fork_repos": 51,
   "total_stars": 35,
   "total_forks": 3,
-  "total_releases": 15,
+  "total_releases": 17,
   "top_languages": [
     {
       "name": "Python",
-      "bytes": 5935537,
-      "percent": 55.9
+      "bytes": 6086419,
+      "percent": 56.3
     },
     {
       "name": "TypeScript",
       "bytes": 1660918,
-      "percent": 15.6
+      "percent": 15.4
     },
     {
       "name": "JavaScript",
-      "bytes": 1428824,
+      "bytes": 1447860,
       "percent": 13.4
     },
     {
       "name": "HTML",
-      "bytes": 638567,
+      "bytes": 648872,
       "percent": 6.0
     },
     {
       "name": "GDScript",
       "bytes": 480321,
-      "percent": 4.5
+      "percent": 4.4
     },
     {
       "name": "CSS",
-      "bytes": 409491,
+      "bytes": 417410,
       "percent": 3.9
     }
   ],
   "weeks": [
-    [
-      {
-        "date": "2025-12-14",
-        "weekday": 0,
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-15",
-        "weekday": 1,
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-16",
-        "weekday": 2,
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-17",
-        "weekday": 3,
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-18",
-        "weekday": 4,
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-19",
-        "weekday": 5,
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-20",
-        "weekday": 6,
-        "contributionCount": 0
-      }
-    ],
     [
       {
         "date": "2025-12-21",
@@ -2011,46 +1974,18 @@
       {
         "date": "2026-12-19",
         "weekday": 6,
-        "contributionCount": 0
+        "contributionCount": 3
+      }
+    ],
+    [
+      {
+        "date": "2026-12-20",
+        "weekday": 0,
+        "contributionCount": 1
       }
     ]
   ],
   "days": [
-    {
-      "date": "2025-12-14",
-      "weekday": 0,
-      "contributionCount": 0
-    },
-    {
-      "date": "2025-12-15",
-      "weekday": 1,
-      "contributionCount": 0
-    },
-    {
-      "date": "2025-12-16",
-      "weekday": 2,
-      "contributionCount": 0
-    },
-    {
-      "date": "2025-12-17",
-      "weekday": 3,
-      "contributionCount": 0
-    },
-    {
-      "date": "2025-12-18",
-      "weekday": 4,
-      "contributionCount": 0
-    },
-    {
-      "date": "2025-12-19",
-      "weekday": 5,
-      "contributionCount": 0
-    },
-    {
-      "date": "2025-12-20",
-      "weekday": 6,
-      "contributionCount": 0
-    },
     {
       "date": "2025-12-21",
       "weekday": 0,
@@ -3869,7 +3804,12 @@
     {
       "date": "2026-12-19",
       "weekday": 6,
-      "contributionCount": 0
+      "contributionCount": 3
+    },
+    {
+      "date": "2026-12-20",
+      "weekday": 0,
+      "contributionCount": 1
     }
   ]
 }
