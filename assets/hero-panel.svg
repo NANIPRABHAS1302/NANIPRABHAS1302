@@ -68,7 +68,7 @@
     <text x="208" y="49" text-anchor="end" class="m" font-size="11.5" font-weight="700" fill="#F0F6FC">464</text>
 
     <text x="14" y="70" class="m" font-size="10.5" fill="#8B949E">Active Streak</text>
-    <text x="208" y="70" text-anchor="end" class="m" font-size="11.5" font-weight="700" fill="#FB7185">12 days</text>
+    <text x="208" y="70" text-anchor="end" class="m" font-size="11.5" font-weight="700" fill="#FB7185">0 days</text>
 
     <text x="14" y="91" class="m" font-size="10.5" fill="#8B949E">Public Repos</text>
     <text x="208" y="91" text-anchor="end" class="m" font-size="11.5" font-weight="700" fill="#F0F6FC">55</text>
@@ -79,5 +79,5 @@
 
   <!-- Bottom Accent Footer -->
   <line x1="28" y1="148" x2="624" y2="148" stroke="#21262D" stroke-width="1"/>
-  <text x="28" y="165" class="m" font-size="9.8" fill="#8B949E">ORCID 0009-0001-6721-2855 · naniprabhas1302.github.io · Synced 21 Dec 2026, 11:28 IST</text>
+  <text x="28" y="165" class="m" font-size="9.8" fill="#8B949E">ORCID 0009-0001-6721-2855 · naniprabhas1302.github.io · Synced 22 Dec 2026, 12:23 IST</text>
 </svg>
