@@ -1,22 +1,22 @@
 {
   "username": "NANIPRABHAS1302",
   "source": "github_graphql",
-  "updated_at_ist": "25 Dec 2026, 12:08 IST",
-  "updated_at_iso": "2026-12-25T12:08:05+05:30",
-  "total_contributions": 488,
-  "total_commit_contributions": 360,
+  "updated_at_ist": "26 Dec 2026, 11:52 IST",
+  "updated_at_iso": "2026-12-26T11:52:05+05:30",
+  "total_contributions": 490,
+  "total_commit_contributions": 361,
   "total_pr_contributions": 62,
   "total_issue_contributions": 10,
-  "contributed_repos": 48,
+  "contributed_repos": 49,
   "avg_per_day": 1.34,
-  "current_streak": 2,
+  "current_streak": 3,
   "longest_streak": 12,
   "best_day": {
     "date": "2026-12-11",
     "contributionCount": 147
   },
-  "public_repos": 56,
-  "non_fork_repos": 52,
+  "public_repos": 57,
+  "non_fork_repos": 53,
   "total_stars": 35,
   "total_forks": 4,
   "total_releases": 17,
@@ -24,32 +24,32 @@
     {
       "name": "Python",
       "bytes": 7008717,
-      "percent": 57.5
+      "percent": 57.1
     },
     {
       "name": "JavaScript",
-      "bytes": 1768050,
-      "percent": 14.5
+      "bytes": 1815813,
+      "percent": 14.8
     },
     {
       "name": "TypeScript",
       "bytes": 1660918,
-      "percent": 13.6
+      "percent": 13.5
     },
     {
       "name": "HTML",
-      "bytes": 731722,
-      "percent": 6.0
+      "bytes": 744735,
+      "percent": 6.1
+    },
+    {
+      "name": "CSS",
+      "bytes": 487453,
+      "percent": 4.0
     },
     {
       "name": "GDScript",
       "bytes": 480321,
       "percent": 3.9
-    },
-    {
-      "name": "CSS",
-      "bytes": 468423,
-      "percent": 3.8
     }
   ],
   "weeks": [
@@ -2006,6 +2006,11 @@
       {
         "date": "2026-12-25",
         "weekday": 5,
+        "contributionCount": 2
+      },
+      {
+        "date": "2026-12-26",
+        "weekday": 6,
         "contributionCount": 0
       }
     ]
@@ -3859,6 +3864,11 @@
     {
       "date": "2026-12-25",
       "weekday": 5,
+      "contributionCount": 2
+    },
+    {
+      "date": "2026-12-26",
+      "weekday": 6,
       "contributionCount": 0
     }
   ]
