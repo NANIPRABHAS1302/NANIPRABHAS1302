@@ -2,12 +2,12 @@
   "username": "NANIPRABHAS1302",
   "source": "github_graphql",
   "privacy": "public_only",
-  "updated_at_ist": "26 Dec 2026, 11:52 IST",
-  "updated_at_iso": "2026-12-26T11:52:05+05:30",
-  "range_start": "2025-12-21",
-  "range_end": "2026-12-26",
-  "total_public_contributions": 436,
-  "active_days": 46,
+  "updated_at_ist": "27 Dec 2026, 11:41 IST",
+  "updated_at_iso": "2026-12-27T11:41:25+05:30",
+  "range_start": "2025-12-28",
+  "range_end": "2026-12-27",
+  "total_public_contributions": 435,
+  "active_days": 47,
   "public_repos_touched": [
     ".github",
     "aegis-mcp",
@@ -60,41 +60,6 @@
     "WebPulse-Intelligence"
   ],
   "calendar": [
-    {
-      "date": "2025-12-21",
-      "weekday": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "weekday": 1,
-      "count": 0
-    },
-    {
-      "date": "2025-12-23",
-      "weekday": 2,
-      "count": 0
-    },
-    {
-      "date": "2025-12-24",
-      "weekday": 3,
-      "count": 0
-    },
-    {
-      "date": "2025-12-25",
-      "weekday": 4,
-      "count": 0
-    },
-    {
-      "date": "2025-12-26",
-      "weekday": 5,
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "weekday": 6,
-      "count": 0
-    },
     {
       "date": "2025-12-28",
       "weekday": 0,
@@ -1898,7 +1863,7 @@
     {
       "date": "2026-12-23",
       "weekday": 3,
-      "count": 6
+      "count": 3
     },
     {
       "date": "2026-12-24",
@@ -1913,6 +1878,11 @@
     {
       "date": "2026-12-26",
       "weekday": 6,
+      "count": 2
+    },
+    {
+      "date": "2026-12-27",
+      "weekday": 0,
       "count": 0
     }
   ],
@@ -2758,12 +2728,12 @@
     },
     {
       "date": "2026-12-23",
-      "total": 6,
+      "total": 3,
       "repos": [
         {
           "name": "tbo-routeiq",
           "url": "https://github.com/NANIPRABHAS1302/tbo-routeiq",
-          "commits": 6,
+          "commits": 3,
           "prs": 0,
           "issues": 0
         }
@@ -2790,6 +2760,19 @@
           "name": "travel-wrapped",
           "url": "https://github.com/NANIPRABHAS1302/travel-wrapped",
           "commits": 1,
+          "prs": 0,
+          "issues": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "total": 2,
+      "repos": [
+        {
+          "name": "travel-wrapped",
+          "url": "https://github.com/NANIPRABHAS1302/travel-wrapped",
+          "commits": 2,
           "prs": 0,
           "issues": 0
         }
