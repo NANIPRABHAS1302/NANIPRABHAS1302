@@ -18,6 +18,10 @@ function parseFiniteNumber(value) {
   return Number.isFinite(num) ? num : null;
 }
 
+export function roundCoord(value) {
+  return Math.round(Number(value) * 100) / 100;
+}
+
 function resolveTimezoneLabel(timezone, fallbackLabel, now = new Date()) {
   if (fallbackLabel) return fallbackLabel;
   try {
@@ -63,8 +67,8 @@ export function loadConfig(
       loc.countryId ||
       base.countryId
   );
-  const lat = envLat ?? locLat ?? Number(base.lat);
-  const lon = envLon ?? locLon ?? Number(base.lon);
+  const lat = roundCoord(envLat ?? locLat ?? Number(base.lat));
+  const lon = roundCoord(envLon ?? locLon ?? Number(base.lon));
   const timezone =
     process.env.LOCATION_TIMEZONE || loc.timezone || base.timezone;
   const explicitTzLabel =
@@ -187,9 +191,11 @@ function project(world, lon, lat) {
 }
 
 function formatCoordinates(lat, lon) {
-  const ns = lat >= 0 ? "N" : "S";
-  const ew = lon >= 0 ? "E" : "W";
-  return `${Math.abs(lat).toFixed(4)}° ${ns}, ${Math.abs(lon).toFixed(4)}° ${ew}`;
+  const safeLat = roundCoord(lat);
+  const safeLon = roundCoord(lon);
+  const ns = safeLat >= 0 ? "N" : "S";
+  const ew = safeLon >= 0 ? "E" : "W";
+  return `${Math.abs(safeLat).toFixed(2)}° ${ns}, ${Math.abs(safeLon).toFixed(2)}° ${ew}`;
 }
 
 function formatUpdatedTimestamp(updatedAt, tz, tzLabel, now) {

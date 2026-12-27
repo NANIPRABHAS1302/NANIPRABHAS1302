@@ -167,6 +167,8 @@ def test_location_json_schema() -> None:
         assert key in data, f"Missing key '{key}' in location.json"
     assert isinstance(data["lat"], (int, float))
     assert isinstance(data["lon"], (int, float))
+    assert round(data["lat"], 2) == data["lat"]
+    assert round(data["lon"], 2) == data["lon"]
 
 
 @pytest.mark.parametrize(
@@ -188,11 +190,14 @@ def test_where_i_am_svg_telemetry_and_xml_safety(svg_name: str) -> None:
 
     loc = json.loads((ROOT / "location.json").read_text(encoding="utf-8"))
     city_upper = loc["city"].upper()
+    lat_str = f"{abs(round(loc['lat'], 2)):.2f}° {'N' if loc['lat'] >= 0 else 'S'}"
+    lon_str = f"{abs(round(loc['lon'], 2)):.2f}° {'E' if loc['lon'] >= 0 else 'W'}"
     for marker in (
         "LIVE GPS TRACKING",
         f"STATUS: ONLINE • {city_upper}",
         "LIVE LOCATION:",
         f"{loc['city']}, {loc['country']}",
+        f"{lat_str}, {lon_str}",
         "Active Ping",
         f"LIVE LOCATION • {city_upper}",
         "GPS SIGNAL:",
