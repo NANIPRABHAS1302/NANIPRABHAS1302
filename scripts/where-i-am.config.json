@@ -7,8 +7,8 @@
   "lon": 77.5946,
   "timezone": "Asia/Kolkata",
   "timezoneLabel": "IST",
-  "accent": "#ef4444",
-  "accentLight": "#dc2626",
+  "accent": "#E11D48",
+  "accentLight": "#E11D48",
   "output": "assets/where-i-am.svg",
   "outputLight": "assets/where-i-am-light.svg",
   "activeRepos": 3

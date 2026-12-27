@@ -158,3 +158,49 @@ def test_readme_links_city_svg_to_interactive_skyline() -> None:
     assert 'href="https://naniprabhas1302.github.io/skyline/"' in readme
     assert "assets/contribution-city.svg" in readme
 
+
+def test_location_json_schema() -> None:
+    loc_path = ROOT / "location.json"
+    assert loc_path.exists(), "Missing location.json"
+    data = json.loads(loc_path.read_text(encoding="utf-8"))
+    for key in ("city", "country", "lat", "lon", "timezone", "updated_at"):
+        assert key in data, f"Missing key '{key}' in location.json"
+    assert isinstance(data["lat"], (int, float))
+    assert isinstance(data["lon"], (int, float))
+
+
+@pytest.mark.parametrize(
+    "svg_name",
+    ["where-i-am.svg", "where-i-am-light.svg"],
+)
+def test_where_i_am_svg_telemetry_and_xml_safety(svg_name: str) -> None:
+    svg_path = ASSETS / svg_name
+    assert svg_path.exists(), f"Missing generated SVG: {svg_path}"
+    raw = svg_path.read_text(encoding="utf-8")
+    byte_len = len(raw.encode("utf-8"))
+    assert byte_len <= MAX_SVG_BYTES, f"{svg_name} exceeds 150 KB CI budget ({byte_len} bytes)"
+
+    root = ET.fromstring(raw)
+    assert root.tag.endswith("svg")
+    assert root.attrib.get("viewBox") == "0 0 960 540"
+    assert not re.search(r"<script\b", raw, re.IGNORECASE)
+    assert "<!--" not in raw, f"Unexpected XML comment in {svg_name}"
+
+    loc = json.loads((ROOT / "location.json").read_text(encoding="utf-8"))
+    city_upper = loc["city"].upper()
+    for marker in (
+        "LIVE GPS TRACKING",
+        f"STATUS: ONLINE • {city_upper}",
+        "LIVE LOCATION:",
+        f"{loc['city']}, {loc['country']}",
+        "Active Ping",
+        f"LIVE LOCATION • {city_upper}",
+        "GPS SIGNAL:",
+        "STRONG",
+    ):
+        assert marker in raw, f"Missing '{marker}' in {svg_name}"
+
+    animates = [el for el in root.iter() if el.tag.endswith("animate")]
+    assert any(el.attrib.get("attributeName") == "r" for el in animates), f"Missing radar pulse <animate> in {svg_name}"
+
+

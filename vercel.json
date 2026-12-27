@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
     "api/where-i-am.mjs": {
-      "includeFiles": "{scripts/where-i-am.config.json,scripts/data/world-countries.json,tests/fixtures/*.json}"
+      "includeFiles": "{location.json,scripts/where-i-am.config.json,scripts/data/world-countries.json,tests/fixtures/*.json}"
     }
   },
   "rewrites": [

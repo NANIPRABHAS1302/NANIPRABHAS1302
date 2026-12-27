@@ -1,12 +1,3 @@
-/**
- * Vercel Serverless Function: /api/where-i-am (also rewritten from /where-i-am.svg)
- * Renders live-on-load IST time, Open-Meteo Bengaluru weather, and GitHub stats
- * reusing the pure SVG renderer in scripts/generate_where_card.mjs.
- *
- * Query params:
- *   ?theme=dark  (default)
- *   ?theme=light
- */
 import {
   loadConfig,
   loadFixtureData,
@@ -65,7 +56,6 @@ export default async function handler(req, res) {
     res.setHeader("X-Content-Type-Options", "nosniff");
     res.status(200).send(svg);
   } catch (err) {
-    // Ultimate fail-safe: render live IST clock + fallback fixture snapshot
     const cfg = loadConfig();
     const world = loadWorldData();
     const fb = lastGoodSnapshot || loadFixtureData();
@@ -77,7 +67,10 @@ export default async function handler(req, res) {
       now: new Date()
     });
     res.setHeader("Content-Type", "image/svg+xml; charset=utf-8");
-    res.setHeader("Cache-Control", "public, max-age=0, s-maxage=30, stale-while-revalidate=120");
+    res.setHeader(
+      "Cache-Control",
+      "public, max-age=0, s-maxage=30, stale-while-revalidate=120"
+    );
     res.setHeader("X-Content-Type-Options", "nosniff");
     res.status(200).send(svg);
   }
